@@ -1,4 +1,4 @@
-# Installation and running Warteschlangensimulator
+# Installing and running Warteschlangensimulator
 
 ## Java Environment
 

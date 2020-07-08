@@ -26,4 +26,4 @@ When using the Windows installer there are two modes: Installing Warteschlangens
 
 ## Running Warteschlangensimulator on a server
 
-Warteschlangensimulator can also be ran on a remote server in command-line mode. Because all model, statistics etc. file are completely system independent, models can be created on a slow Windows desktop computer and the corresponding simulation can be performed on a fast remote Linux server. See reference page for a list of all command-line parameters.
+Warteschlangensimulator can also be ran on a remote server in command-line mode. Because all model, statistics etc. file are completely system independent, models can be created on a slow Windows desktop computer and the corresponding simulation can be performed on a fast remote Linux server. See the [[reference page|References]] for a list of all command-line parameters.

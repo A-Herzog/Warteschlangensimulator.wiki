@@ -26,10 +26,10 @@ Because xml files tend to get large, Warteschlangensimulator can optionally zip 
 
 The fact Warteschlangensimulator uses xml as it's home format, does not mean it will not understand other formats: Table data can be loaded and stored in xlsx as well as in ods format. And for report generation pdf, docx, odt, html, tex and many more are available.
 
-# Can I use Warteschlangensimulator for commercial projects?
+## Can I use Warteschlangensimulator for commercial projects?
 
 Yes. Warteschlangensimulator is licensed unter the permissive [Apache License Version 2.0](https://github.com/A-Herzog/Warteschlangensimulator/blob/master/LICENSE) which allows private as well as commercial usage. It allows to modify the source code and to redistribute new versions - as long as the license and the copyright notices are kept. For more details on the Apache License Version 2.0 see: [choosealicense.com/licenses/apache-2.0/](https://choosealicense.com/licenses/apache-2.0/)
 
-# Where can I find example models to understand how Warteschlangensimulator works?
+## Where can I find example models to understand how Warteschlangensimulator works?
 
 There are many built-in example models available directly from the file menu of Warteschlangensimulator. In the file menu you will also find a model generator which can create simple models for you. You will only need to specify some basic properties of the queueing systems to be generated.

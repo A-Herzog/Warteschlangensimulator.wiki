@@ -11,6 +11,8 @@ All reference files are in **pdf** file format. These files can be opend in any 
 * [Short introduction toWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, English)
 * [Kurzeinführung Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, German)
 
+(Note: There is also a built-in **interactive tutorial** available in Warteschlangensimulator directly from the help menu.)
+
 ## Description of all stations available for modeling
 
 * [Element reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-en.pdf) (pdf, English)
@@ -25,6 +27,8 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 * [Command-line reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Commandline-en.pdf) (pdf, English)
 * [Kommandozeilenbefehlsreferenz Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Commandline-de.pdf) (pdf, German)
+
+(Note: The command-line parameters can be tried out directly from the extras menu in Warteschlangensimulator.)
 
 ## Description of all available hotkeys
 

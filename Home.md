@@ -19,6 +19,7 @@ An **overview of the features** including some **screenshots** can be found on t
 ## Content of this Wiki
 
 * [[Installing and running Warteschlangensimulator|Installing]]
+* [[Example models|Examples]]
 * [[Available pdf references|References]]
 * [[Frequently asked questions (FAQs)|FAQs]]
 * [[Troubleshooting|Troubleshooting]]

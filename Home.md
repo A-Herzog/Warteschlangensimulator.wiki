@@ -20,6 +20,7 @@ An **overview of the features** including some **screenshots** can be found on t
 
 * [[Installing and running Warteschlangensimulator|Installing]]
 * [[Available pdf references|References]]
+* [[Frequently asked questions (FAQs)|FAQs]]
 * [[License of Warteschlangensimulator|License]]
 
 ## For developers

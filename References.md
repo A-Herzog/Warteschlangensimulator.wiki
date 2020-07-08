@@ -1,0 +1,30 @@
+There are many references for Warteschlangensimulator. These references are installed together with the program but are also available online.
+
+## pdf file format
+
+All reference files are in **pdf** file format. These files can be opend in any modern web browser or in a dedicated pdf viewer like [Acrobat Reader](https://get.adobe.com/de/reader/).
+
+## Tutorial
+
+* [Short introduction toWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, English)
+* [Kurzeinführung Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, German)
+
+## Description of all stations available for modeling
+
+* [Element reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-en.pdf) (pdf, English)
+* [Elementenreferenz Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-de.pdf) (pdf, German)
+
+## Description of all calculation and scripting commands
+
+* [Calculation and scripting command reference for Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Scripting-en.pdf) (pdf, English)
+* [Rechen- und Skriptbefehlsreferenzfür den Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Scripting-de.pdf) (pdf, German)
+
+## Description of all available command-line parameters
+
+* [Command-line reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Commandline-en.pdf) (pdf, English)
+* [Kommandozeilenbefehlsreferenz Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Commandline-de.pdf) (pdf, German)
+
+## Description of all available hotkeys
+
+* [Hotkey reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Hotkeys-en.pdf) (pdf, English)
+* [Referenz der Tastenkombinationen im Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Hotkeys-de.pdf) (pdf, German)

@@ -34,3 +34,9 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 * [Hotkey reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Hotkeys-en.pdf) (pdf, English)
 * [Referenz der Tastenkombinationen im Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Hotkeys-de.pdf) (pdf, German)
+
+## Warteschlangensimulator slides
+
+These slides are not built-in in Warteschlangensimulator. They show what Warteschlangensimulator is and what it can do:
+
+* [Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf) (pdf, English)

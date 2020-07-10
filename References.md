@@ -15,13 +15,13 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 ## Description of all stations available for modeling
 
-* [Element reference forWarteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-en.pdf) (pdf, English)
+* [Element reference for Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-en.pdf) (pdf, English)
 * [Elementenreferenz Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-de.pdf) (pdf, German)
 
 ## Description of all calculation and scripting commands
 
 * [Calculation and scripting command reference for Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Scripting-en.pdf) (pdf, English)
-* [Rechen- und Skriptbefehlsreferenzfür den Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Scripting-de.pdf) (pdf, German)
+* [Rechen- und Skriptbefehlsreferenz für den Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Scripting-de.pdf) (pdf, German)
 
 ## Description of all available command-line parameters
 

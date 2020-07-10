@@ -1,8 +1,148 @@
 # Example models
 
 There are many built-in example models in Warteschlangensimulator. The example models will explain how the different station types work. You can load any example directly from the file menu:
-![Examples sub menu in the file menu](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExamplesMenu.png)
+![Examples sub menu in the file menu](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/Screenshot_ExamplesMenu.png)
 
 ## Model generator
 
 Additionally there is a model generator (also available from the file menu; just the next menu item) which will create complete queueing models automatically for you. All you need to do is to specify some basic properties: number of client sources, number of process station, type of workload (low, medium, heavy), queueing discipline (FIFO, LIFO, random) etc.
+
+## List of all example models available in Warteschlangensimulator
+
+### Erlang C comparison model
+![Erlang C comparison model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ErlangC1.png)
+
+***
+
+### Client types with different priorities
+![Client types with different priorities](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Kundentypen.png)
+
+***
+
+### Queue with impatient clients and retry
+![Queue with impatient clients and retry](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Warteabbrecher.png)
+
+***
+
+### Resource shared between multiple stations
+![Resource shared between multiple stations](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SharedResources.png)
+
+***
+
+### Queueing system design
+![Queueing system design](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Vergleiche2.png)
+
+***
+
+### Queueing system design with control
+![Queueing system design with control](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Vergleiche3.png)
+
+***
+
+### Push and pull production
+![Push and pull production](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPull.png)
+
+***
+
+### Push and pull production with multiple segments
+![Push and pull production with multiple segments](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPullMulti.png)
+
+***
+
+### Waiting time depending process times
+![Waiting time depending process times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPullThroughput.png)
+
+***
+
+### Workload depending number of operators
+![Workload depending number of operators](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ChangeResourceCountCompare.png)
+
+***
+
+### Limited number of clients at a station
+![Limited number of clients at a station](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Variable.png)
+
+***
+
+### Law of large numbers
+![Law of large numbers](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_GesetzDerGroßenZahlen.png)
+
+***
+
+### Galton box
+![Galton box](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Galton.png)
+
+***
+
+### Call center model
+![Call center model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Callcenter.png)
+
+***
+
+### Operators as simulation objects
+![Operators as simulation objects](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BedienerAlsSimulationsobjekte.png)
+
+***
+
+### Transport of components between multiple factories
+![Transport of components between multiple factories](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Transport.png)
+
+***
+
+### Transport of components using transporters
+![Transport of components using transporters](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Transporter.png)
+
+***
+
+### Combining orders and warehouse items
+![Combining orders and warehouse items](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MultiSignalBarrier.png)
+
+***
+
+### Restaurant as queueing system
+![Restaurant as queueing system](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Restaurant.png)
+
+***
+
+### Construction site traffic lights
+![Construction site traffic lights](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Baustellenampel.png)
+
+***
+
+### Temporary batches
+![Temporary batches](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Batch.png)
+
+***
+
+### Model with break times for the operator
+![Model with break times for the operator](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Failure.png)
+
+***
+
+### Machine with set up times
+![Machine with set up times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SetUpTimes.png)
+
+***
+
+### Releasing clients based on Javascript
+![Releasing clients based on Javascript](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_HoldJS.png)
+
+***
+
+### Restricted buffer between the stations
+![Restricted buffer between the stations](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_RestriktierterPuffer.png)
+
+***
+
+### Continuous time values
+![Continuous time values](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Analog.png)
+
+***
+
+### Poisson arrivals see time averages
+![Poisson arrivals see time averages](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PASTA.png)
+
+***
+
+### Central limit theorem
+![Central limit theorem](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ZentralerGrenzwertsatz.png)

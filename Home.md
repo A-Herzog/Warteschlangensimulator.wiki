@@ -21,6 +21,7 @@ An **overview of the features** including some **screenshots** can be found on t
 * [[Installing and running Warteschlangensimulator|Installing]]
 * [[Example models|Examples]]
 * [[Available pdf references|References]]
+* [Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf) (pdf)
 * [[Frequently asked questions (FAQs)|FAQs]]
 * [[Troubleshooting|Troubleshooting]]
 * [[License of Warteschlangensimulator|License]]

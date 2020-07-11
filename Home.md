@@ -29,3 +29,4 @@ An **overview of the features** including some **screenshots** can be found on t
 ## For developers
 
 * [[Building Warteschlangensimulator from source|Building]]
+* [[Architecture of the simulator|Architecture]]

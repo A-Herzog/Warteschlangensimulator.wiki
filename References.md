@@ -40,3 +40,6 @@ All reference files are in **pdf** file format. These files can be opend in any 
 These slides are not built-in in Warteschlangensimulator. They show what Warteschlangensimulator is and what it can do:
 
 * [Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf) (pdf, English)
+
+
+[![Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.png)](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf)

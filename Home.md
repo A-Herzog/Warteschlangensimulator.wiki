@@ -31,3 +31,6 @@ An **overview of the features** including some **screenshots** can be found on t
 
 * [[Building Warteschlangensimulator from source|Building]]
 * [[Architecture of the simulator|Architecture]]
+* [DTD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
+* [XSD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
+* [Distribution xml format reference](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Distributions.pdf)

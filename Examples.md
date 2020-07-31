@@ -139,6 +139,11 @@ Additionally there is a model generator (also available from the file menu; just
 
 ***
 
+### Two separate queues with jockeying
+![Two separate queues with jockeying](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Jockeying.png)
+
+***
+
 ### Poisson arrivals see time averages
 ![Poisson arrivals see time averages](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PASTA.png)
 

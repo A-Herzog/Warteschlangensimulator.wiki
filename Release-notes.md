@@ -1,3 +1,11 @@
+## Plans and fixes for version 4.6 (October 2020)
+
+* The simulation can now also be terminated when a certain batch means confidence radius for waiting times is reached.
+* User-defined levels can now be specified for displaying quantils.
+* [Fix] If the number of arrivals was not used as a termination condition for the simulation, the warm-up phase settling were ignored.
+* [Fix] If a warm-up phase was used, too long inter-arrival times were reported.
+* [Fix] If more than 2.1 billion clients are to be simulated in single core mode, errors could occur.
+
 ## Version 4.5.0 (2020-08-03)
 
 * Elements on the drawing surface can now be assigned to layers.

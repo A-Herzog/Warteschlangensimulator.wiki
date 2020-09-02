@@ -49,4 +49,4 @@ These slides are not built-in in Warteschlangensimulator. They show what Wartesc
 
 * [DTD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
 * [XSD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
-* [Distribution xml format reference](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Distributions.pdf)
+* [Distribution xml format reference](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Distributions.pdf) (pdf, English)

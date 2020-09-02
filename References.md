@@ -10,6 +10,7 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 * [Short introduction to Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, English)
 * [Kurzeinführung Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, German)
+* [Tutorial on this homepage](https://a-herzog.github.io/Warteschlangensimulator/Tutorial/)
 
 (Note: There is also a built-in **interactive tutorial** available in Warteschlangensimulator directly from the help menu.)
 

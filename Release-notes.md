@@ -2,9 +2,11 @@
 
 * The simulation can now also be terminated when a certain batch means confidence radius for waiting times is reached.
 * User-defined levels can now be specified for displaying quantils.
+* Flow factors are now also shown in the statistics.
 * [Fix] If the number of arrivals was not used as a termination condition for the simulation, the warm-up phase settling were ignored.
 * [Fix] If a warm-up phase was used, too long inter-arrival times were reported.
 * [Fix] If more than 2.1 billion clients are to be simulated in single core mode, errors could occur.
+* [Fix] On the statistics page for displaying the times by stations, the service times were incorrectly displayed as residence times.
 
 ## Version 4.5.0 (2020-08-03)
 

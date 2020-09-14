@@ -20,7 +20,7 @@ An **overview of the features** including some **screenshots** can be found on t
 
 * [[Installing and running Warteschlangensimulator|Installing]]
 * [[Example models|Examples]]
-* [Tutorial](https://a-herzog.github.io/Warteschlangensimulator/Tutorial/)
+* [Tutorial (English)](https://a-herzog.github.io/Warteschlangensimulator/Tutorial_en/), [Tutorial (German)](https://a-herzog.github.io/Warteschlangensimulator/Tutorial_de/)
 * [[Available pdf references|References]]
 * [Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf) (pdf)
 * [[Videos introducing Warteschlangensimulator|Videos]]

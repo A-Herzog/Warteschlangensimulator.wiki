@@ -14,7 +14,7 @@ An **overview of the features** including some **screenshots** can be found on t
 4. In the help menu you will find an **interactive tutorial**.
 5. In the file menu you will find many ready to use **example models**.
 6. Do not forget to have fun running some of the models in animation mode.
-6. For some more information you can read the [pdf introduction](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) or have a look into the [tutorial](https://a-herzog.github.io/Warteschlangensimulator/Tutorial/).
+6. For some more information you can read the [pdf introduction](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) or have a look into the [tutorial](https://a-herzog.github.io/Warteschlangensimulator/Tutorial_en/).
 
 ## Content of this Wiki
 

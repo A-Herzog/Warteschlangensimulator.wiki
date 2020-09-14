@@ -8,9 +8,12 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 ## Tutorial
 
-* [Short introduction to Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, English)
+* [Short introduction to Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-en.pdf) (pdf, English)
 * [Kurzeinführung Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-de.pdf) (pdf, German)
-* [Tutorial on this homepage](https://a-herzog.github.io/Warteschlangensimulator/Tutorial/) (English)
+* [Tutorial slides](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Tutorial-en.pdf) (pdf, English)
+* [Tutorial Folien](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Tutorial-de.pdf) (pdf, German)
+* [Tutorial on this homepage](https://a-herzog.github.io/Warteschlangensimulator/Tutorial_en/) (English)
+* [Tutorial on this homepage](https://a-herzog.github.io/Warteschlangensimulator/Tutorial_de/) (German)
 
 (Note: There is also a built-in **interactive tutorial** available in Warteschlangensimulator directly from the help menu.)
 
@@ -46,8 +49,12 @@ These slides are not built-in in Warteschlangensimulator. They show what Wartesc
 
 [![Slides introducing Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.png)](https://a-herzog.github.io/Warteschlangensimulator/IntroducingWarteschlangensimulator.pdf)
 
+* [Tutorial slides](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Tutorial-en.pdf) (pdf, English)
+* [Tutorial Folien](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Tutorial-de.pdf) (pdf, German)
+
 ## XML file format description
 
 * [DTD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
 * [XSD file for xml format description](https://a-herzog.github.io/Warteschlangensimulator/Simulator.dtd)
 * [Distribution xml format reference](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Distributions.pdf) (pdf, English)
+* [[Architecture of the simulator|Architecture]]

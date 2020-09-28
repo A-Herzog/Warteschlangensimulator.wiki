@@ -1,12 +1,36 @@
 ## Plans and fixes for version 4.6 (October 2020)
 
+* When comparing the simulation results with the analytical formulas, reasons for possible discrepancies and the limits of the theoretical models are now listed.
 * The simulation can now also be terminated when a certain batch means confidence radius for waiting times is reached.
+* In multi-core mode, the simulation load can now be dynamically distributed over the threads to optimally utilize the available system performance.
+* Recording station statistics during the simulation can be disabled on station basis.
+* When logging the simulation events, the station IDs can now optionally be output in a separate column.
+* Teleport routes can now be inserted on connecting edges directly via the context menu.
+* During optimization, temporary degradations of the target value can now optionally be allowed (Simulated Annealing).
 * User-defined levels can now be specified for displaying quantils.
 * Flow factors are now also shown in the statistics.
+* It is now possible to search for strings in statistic texts.
+* Variable names now may contain digits (but are not allowed to start with a digit).
+* The Java theme to be used to render the graphical user interface can be setup now.
+* More memory efficient loading and saving of json files.
+* Statistics HTML web apps can now also be created via command line.
+* Improved automatic generated model descriptions
+* Station descriptions can now optionally be displayed directly in the tooltips of the stations.
+* Confidence intervals are now also output for user-defined statistic data.
+* When saving models, backup copies can now optionally be created.
+* Statistics charts can now be displayed directly in Excel.
+* Line numbers are now displayed in script editors.
+* Significantly reduced memory consumption for recording batch means confidence intervals.
 * [Fix] If the number of arrivals was not used as a termination condition for the simulation, the warm-up phase settling were ignored.
 * [Fix] If a warm-up phase was used, too long inter-arrival times were reported.
+* [Fix] Teleport targets in submodels were not detected correctly.
+* [Fix] For Submodels a wrong value for the number of clients at the station was reported in the statistics.
 * [Fix] If more than 2.1 billion clients are to be simulated in single core mode, errors could occur.
 * [Fix] On the statistics page for displaying the times by stations, the service times were incorrectly displayed as residence times.
+* [Fix] Creating statistics web-apps failed if the simulator was run on a system with no graphical output available.
+* [Fix] The station overview in the statistics viewer could have been incomplete.
+* [Fix] When changing the order of the entries in the edit dialog of a statistics station, the entries were partially damaged. 
+* [Fix] The settings for the number of decimal digits to be displayed were ignored on the statistics page for comparison with the analytical models.
 
 ## Version 4.5.0 (2020-08-03)
 

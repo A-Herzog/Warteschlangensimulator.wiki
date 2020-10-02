@@ -1,4 +1,4 @@
-## Plans and fixes for version 4.6 (October 2020)
+## Version 4.6.0 (2020-10-05)
 
 * When comparing the simulation results with the analytical formulas, reasons for possible discrepancies and the limits of the theoretical models are now listed.
 * The simulation can now also be terminated when a certain batch means confidence radius for waiting times is reached.
@@ -19,6 +19,7 @@
 * Confidence intervals are now also output for user-defined statistic data.
 * When saving models, backup copies can now optionally be created.
 * Statistics charts can now be displayed directly in Excel.
+* The quick access input field now also recognizes the names of program settings and probability distributions.
 * Line numbers are now displayed in script editors.
 * Significantly reduced memory consumption for recording batch means confidence intervals.
 * [Fix] If the number of arrivals was not used as a termination condition for the simulation, the warm-up phase settling were ignored.

@@ -1,3 +1,7 @@
+## Plans for version 4.7 (early 2021)
+
+* [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
+
 ## Version 4.6.0 (2020-10-05)
 
 * When comparing the simulation results with the analytical formulas, reasons for possible discrepancies and the limits of the theoretical models are now listed.

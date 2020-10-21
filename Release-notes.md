@@ -3,6 +3,7 @@
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
+* [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
 
 ## Version 4.6.0 (2020-10-05)
 

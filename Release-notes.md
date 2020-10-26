@@ -4,6 +4,7 @@
 * Slightly less memory consuming calculation of arithmetic expressions.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
+* [Fix] Fixed background color in diagrams (missing color gradient).
 
 ## Version 4.6.0 (2020-10-05)
 

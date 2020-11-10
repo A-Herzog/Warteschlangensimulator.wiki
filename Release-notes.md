@@ -1,5 +1,6 @@
 ## Plans for version 4.7 (early 2021)
 
+* If no Java is installed, the starter now offers to download and install a Java environment.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.

@@ -6,6 +6,7 @@
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
 * [Fix] Fixed background color in diagrams (missing color gradient).
+* [Fix] If the simulator was executed under a JRE instead of a JDK, the program info dialog could not be opened.
 
 ## Version 4.6.0 (2020-10-05)
 

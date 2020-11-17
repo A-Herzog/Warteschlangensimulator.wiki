@@ -3,6 +3,8 @@
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
+* The undo or redo step to be displayed can now also be selected via dialog.
+* When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
 * [Fix] Fixed background color in diagrams (missing color gradient).

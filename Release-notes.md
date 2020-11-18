@@ -3,6 +3,7 @@
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
+* Support of High-DPI displays.
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.

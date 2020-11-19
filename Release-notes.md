@@ -7,10 +7,13 @@
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.
+* During animations the model can be copied to clipboard as an image or saved as an image in a file with a used-defined name.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] The client pseudo variables for waiting times etc. were not accepted in hold station conditions.
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
+* [Fix] Exporting the model as a svg file failed if the model contained an image.
 * [Fix] Fixed background color in diagrams (missing color gradient).
+* [Fix] When exporting the model as a bmp file a png file was created.
 * [Fix] If the simulator was executed under a JRE instead of a JDK, the program info dialog could not be opened.
 
 ## Version 4.6.0 (2020-10-05)

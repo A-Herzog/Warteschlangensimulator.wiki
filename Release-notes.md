@@ -6,6 +6,7 @@
 * Support of High-DPI displays.
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
+* On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] The client pseudo variables for waiting times etc. were not accepted in hold station conditions.
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.

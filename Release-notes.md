@@ -1,5 +1,6 @@
 ## Plans for version 4.7 (early 2021)
 
+* At script station the Java code can access methods in external class files now.
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.

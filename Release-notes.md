@@ -5,6 +5,7 @@
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * Support of High-DPI displays.
+* Connecting edges can now also be displayed as Bezier curves.
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.

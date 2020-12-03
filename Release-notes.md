@@ -9,6 +9,7 @@
 * It is now easier to define arrival batch sizes at source stations.
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
+* Additional statistical output of inter-arrival times at sources related to batches
 * On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.
 * During animations the model can be copied to clipboard as an image or saved as an image in a file with a used-defined name.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.

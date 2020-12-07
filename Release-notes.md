@@ -8,6 +8,7 @@
 * Connecting edges can now also be displayed as Bezier curves.
 * It is now easier to define arrival batch sizes at source stations.
 * On parameter series, the values of input parameters can now be transferred from one parameter to another.
+* The simulation of all models and parameter series in a directory can be started now by command line.
 * The undo or redo step to be displayed can now also be selected via dialog.
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * Additional statistical output of inter-arrival times at sources related to batches

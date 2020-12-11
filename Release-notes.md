@@ -3,6 +3,7 @@
 * New station type: Batch counter
 * At script station the Java code can access methods in external class files now.
 * If no Java is installed, the starter now offers to download and install a Java environment.
+* Interactive command-line mode
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * Support of High-DPI displays.

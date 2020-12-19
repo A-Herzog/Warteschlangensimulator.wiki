@@ -5,6 +5,7 @@
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Auto-complete function for formula input fields
 * Interactive command-line mode
+* The font sizes and colors in the statistics chart view can now be configured.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * Support of High-DPI displays.

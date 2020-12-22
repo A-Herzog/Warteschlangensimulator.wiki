@@ -7,6 +7,7 @@
 * Interactive command-line mode
 * Additional JDBC database connectors can now be registered for use in Warteschlangensimulator.
 * The font sizes and colors in the statistics chart view can now be configured.
+* The fonts in the station boxes can not be defined for each station individual.
 * Slightly faster simulation with simple models.
 * Slightly less memory consuming calculation of arithmetic expressions.
 * Support of High-DPI displays.

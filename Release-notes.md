@@ -20,6 +20,7 @@
 * When exporting parameter series tables, interpolated values can be added for a later better diagram display.
 * Additional statistical output of inter-arrival times at sources related to batches
 * On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.
+* A background image can now optionally be specified for the drawing surface.
 * During animations the model can be copied to clipboard as an image or saved as an image in a file with a used-defined name.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
 * [Fix] The client pseudo variables for waiting times etc. were not accepted in hold station conditions.

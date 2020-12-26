@@ -1,7 +1,7 @@
 ## Plans for version 4.7 (early 2021)
 
 * New station types: Batch counter and Output (Log)
-* At script station the Java code can access methods in external class files now.
+* At script station the Java code can access methods in external class files now. In addition, (deactivated by default) external programs can be called.
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Auto-complete function for formula input fields
 * Interactive command-line mode

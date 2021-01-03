@@ -1,6 +1,6 @@
-## Plans for version 4.7 (early 2021)
+## Version 4.7 (2021-01-04)
 
-* New station types: Batch counter and Output (Log)
+* New station types: Batch counter, Output (Log)
 * At script station the Java code can access methods in external class files now. In addition, (deactivated by default) external programs can be called.
 * If no Java is installed, the starter now offers to download and install a Java environment.
 * Auto-complete function for formula input fields
@@ -22,13 +22,16 @@
 * On text elements the alignment of the lines (left-justified, centered, right-justified) can be configured now.
 * A background image can now optionally be specified for the drawing surface.
 * During animations the model can be copied to clipboard as an image or saved as an image in a file with a used-defined name.
+* The simulation data dialogs for diagram elements that can be displayed during animations now contain preview images of the diagrams that can be copied and saved directly.
 * [Fix] The option to deactivate multi-core simulation in the program settings dialog did not work.
-* [Fix] The client pseudo variables for waiting times etc. were not accepted in hold station conditions.
+* [Fix] The client pseudo variables for waiting times etc. were not accepted in hold station conditions. 
 * [Fix] When renaming operator groups, the automatic adaptation of the used operator group names was not offered for transport start stations.
 * [Fix] Exporting the model as a svg file failed if the model contained an image.
 * [Fix] Fixed background color in diagrams (missing color gradient).
 * [Fix] When exporting the model as a bmp file a png file was created.
 * [Fix] If the simulator was executed under a JRE instead of a JDK, the program info dialog could not be opened.
+* [Fix] If multiple arrival batch sizes were defined at a source station, the dialog for defining the corresponding rates could become larger than the display area.
+* [Fix] In the statistics viewer, the hotkeys Ctrl+C and Ctrl+Ins to copy the current output did not work.
 
 ## Version 4.6.0 (2020-10-05)
 

@@ -1,3 +1,7 @@
+## Plans for version 4.8 (planned for April 2021)
+
+* The simulation web server now also offers a REST interface.
+
 ## Version 4.7 (2021-01-04)
 
 * New station types: Batch counter, Output (Log)

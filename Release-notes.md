@@ -1,6 +1,7 @@
 ## Plans for version 4.8 (planned for April 2021)
 
 * The simulation web server now also offers a REST interface.
+* Access to the simulator web services can now be secured with credentials.
 
 ## Version 4.7 (2021-01-04)
 

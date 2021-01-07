@@ -2,6 +2,7 @@
 
 * The simulation web server now also offers a REST interface.
 * Access to the simulator web services can now be secured with credentials.
+* Format changes to the statistic diagrams will apply immediately now.
 * [Fix] The edit dialog for decide stations could not be opened.
 * [Fix] Simulation terminated not always correctly.
 

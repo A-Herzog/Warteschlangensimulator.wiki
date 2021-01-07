@@ -1,7 +1,9 @@
-## Plans for version 4.8 (planned for April 2021)
+## Plans for version 4.7.1 (to be released within the next days)
 
 * The simulation web server now also offers a REST interface.
 * Access to the simulator web services can now be secured with credentials.
+* [Fix] The edit dialog for decide stations could not be opened.
+* [Fix] Simulation terminated not always correctly.
 
 ## Version 4.7 (2021-01-04)
 

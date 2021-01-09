@@ -6,7 +6,7 @@
 * Format changes to the statistic diagrams will apply immediately now.
 * [Fix] The edit dialog for decide stations could not be opened.
 * [Fix] Simulation terminated not always correctly.
-* [Fix] The user-defined colors for the client type were not used in all diagrams.
+* [Fix] The user-defined colors for the client types were not used in all diagrams.
 
 ## Version 4.7 (2021-01-04)
 

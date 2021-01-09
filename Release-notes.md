@@ -1,6 +1,7 @@
 ## Plans for version 4.7.1 (to be released within the next days)
 
 * The simulation web server now also offers a REST interface.
+* The simulation web server can now use TLS encryption.
 * Access to the simulator web services can now be secured with credentials.
 * Format changes to the statistic diagrams will apply immediately now.
 * [Fix] The edit dialog for decide stations could not be opened.

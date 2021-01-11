@@ -1,11 +1,11 @@
-## Plans for version 4.7.1 (to be released within the next days)
+## Version 4.7.1 (2021-01-12)
 
 * The simulation web server now also offers a REST interface.
 * The simulation web server can now use TLS encryption.
 * Access to the simulator web services can now be secured with credentials.
 * Format changes to the statistic diagrams will apply immediately now.
 * [Fix] The edit dialog for decide stations could not be opened.
-* [Fix] Simulation terminated not always correctly.
+* [Fix]  Simulation terminated not always correctly.
 * [Fix] The user-defined colors for the client types were not used in all diagrams.
 
 ## Version 4.7 (2021-01-04)

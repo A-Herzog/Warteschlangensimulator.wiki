@@ -1,3 +1,8 @@
+## Plans for version 4.8 (April 2021)
+
+* Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
+* [Fix] Model check before simulation start did not detect wrong transporter to station assignments.
+
 ## Version 4.7.1 (2021-01-12)
 
 * The simulation web server now also offers a REST interface.

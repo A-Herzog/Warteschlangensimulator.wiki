@@ -2,6 +2,7 @@
 
 * The simulator now can receive tasks also via a MQTT client.
 * The outputs on the statistics overview page can now be filtered.
+* Different model views (position and zoom factor) can now be saved and restored.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.
 

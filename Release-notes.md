@@ -1,9 +1,12 @@
 ## Plans for version 4.8 (April 2021)
 
 * The simulator now can receive tasks also via a MQTT client.
+* When branching clients by key-value, multiple matching values can now be specified per output edge.
+* When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
 * The outputs on the statistics overview page can now be filtered.
 * Different model views (position and zoom factor) can now be saved and restored.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
+* All external libraries used in the simulator have been updated to the latest versions.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.
 * [Fix] Background image was not scaled on zooming the drawing surface.
 

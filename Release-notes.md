@@ -6,6 +6,7 @@
 * When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
 * The outputs on the statistics overview page can now be filtered.
 * Different model views (position and zoom factor) can now be saved and restored.
+* Better responsiveness of the program when editing models with table and database sources with a very large number of client types.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
 * All external libraries used in the simulator have been updated to the latest versions.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.

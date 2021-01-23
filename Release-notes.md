@@ -4,6 +4,7 @@
 * The simulator now can receive tasks also via a MQTT client.
 * When branching clients by key-value, multiple matching values can now be specified per output edge.
 * When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
+* At client exit stations, client data can now be stored in a format that can be loaded from table client sources.
 * The outputs on the statistics overview page can now be filtered.
 * Different model views (position and zoom factor) can now be saved and restored.
 * Better responsiveness of the program when editing models with table and database sources with a very large number of client types.

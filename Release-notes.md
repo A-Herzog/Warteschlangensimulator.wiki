@@ -6,6 +6,7 @@
 * When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
 * At client exit stations, client data can now be stored in a format that can be loaded from table client sources.
 * The outputs on the statistics overview page can now be filtered.
+* The client types list at table and database source stations now can be loaded from the external table directly.
 * Different model views (position and zoom factor) can now be saved and restored.
 * Better responsiveness of the program when editing models with table and database sources with a very large number of client types.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.

@@ -1,10 +1,11 @@
 ## Plans for version 4.8 (April 2021)
 
-* New station type: Note
+* New station types: Note and Save and exit
 * The simulator now can receive tasks also via a MQTT client.
 * When branching clients by key-value, multiple matching values can now be specified per output edge.
 * When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
 * At client exit stations, client data can now be stored in a format that can be loaded from table client sources.
+* In scripts, data from inner clients in a batch can now be accessed and logging output can be generated.
 * The outputs on the statistics overview page can now be filtered.
 * The client types list at table and database source stations now can be loaded from the external table directly.
 * Different model views (position and zoom factor) can now be saved and restored.

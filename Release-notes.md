@@ -9,6 +9,8 @@
 * In scripts, data from inner clients in a batch can now be accessed and logging output can be generated.
 * The outputs on the statistics overview page can now be filtered.
 * The client types list at table and database source stations now can be loaded from the external table directly.
+* For the station symbols, it is now possible to individually set whether they are to be displayed mirrored.
+* The calculator window can now be used in parallel with other program functions.
 * Different model views (position and zoom factor) can now be saved and restored.
 * Better responsiveness of the program when editing models with table and database sources with a very large number of client types.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.

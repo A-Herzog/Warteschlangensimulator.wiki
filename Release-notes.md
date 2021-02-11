@@ -6,6 +6,7 @@
 * When branching clients by key-value, multiple matching values can now be specified per output edge.
 * When loading client arrivals from tables or databases, initial waiting, transfer and service times as well as initial costs can now be loaded.
 * At client exit stations, client data can now be stored in a format that can be loaded from table client sources.
+* Tables can now be prepared directly in the program for use at table sources.
 * New image export format: Tiff
 * In scripts, data from inner clients in a batch can now be accessed and logging output can be generated.
 * The outputs on the statistics overview page can now be filtered.

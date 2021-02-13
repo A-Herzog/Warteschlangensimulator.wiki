@@ -10,6 +10,7 @@
 * New image export format: Tiff
 * In scripts, data from inner clients in a batch can now be accessed and logging output can be generated.
 * The outputs on the statistics overview page can now be filtered.
+* Station data histograms can now be created directly from the stations' context menus.
 * The client types list at table and database source stations now can be loaded from the external table directly.
 * For the station symbols, it is now possible to individually set whether they are to be displayed mirrored.
 * The calculator window can now be used in parallel with other program functions.

@@ -12,6 +12,7 @@
 * The outputs on the statistics overview page can now be filtered.
 * Station data histograms can now be created directly from the stations' context menus.
 * The client types list at table and database source stations now can be loaded from the external table directly.
+* The simulation results can now be automatically checked for unusual performance indicator values and appropriate warnings can be displayed.
 * For the station symbols, it is now possible to individually set whether they are to be displayed mirrored.
 * The calculator window can now be used in parallel with other program functions.
 * Different model views (position and zoom factor) can now be saved and restored.

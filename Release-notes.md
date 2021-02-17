@@ -17,6 +17,7 @@
 * The calculator window can now be used in parallel with other program functions.
 * Different model views (position and zoom factor) can now be saved and restored.
 * Better responsiveness of the program when editing models with table and database sources with a very large number of client types.
+* For the background image it can be set whether it should be displayed only on the main drawing surface or also on submodel drawing surface.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
 * All external libraries used in the simulator have been updated to the latest versions.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.

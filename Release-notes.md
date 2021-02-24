@@ -10,7 +10,7 @@
 * New image export format: Tiff
 * In scripts, data from inner clients in a batch can now be accessed and logging output can be generated.
 * The outputs on the statistics overview page can now be filtered.
-* The simulation data dialogs available during an animation for the stations now also display data on waiting clients.
+* The simulation data dialogs available during an animation for the stations now also display data on clients and allow to change them.
 * When recording animations as videos, the video can now optionally be scaled.
 * Station data histograms can now be created directly from the stations' context menus.
 * The client types list at table and database source stations now can be loaded from the external table directly.

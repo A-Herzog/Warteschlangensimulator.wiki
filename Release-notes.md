@@ -18,6 +18,8 @@
 * For the station symbols, it is now possible to individually set whether they are to be displayed mirrored.
 * The calculator window can now be used in parallel with other program functions.
 * Different model views (position and zoom factor) can now be saved and restored.
+* Links to model files, etc. can now be dragged directly from a browser window to the simulator window for loading.
+* In the navigator, the element list can now be sorted by IDs or by names.
 * Better responsiveness of the program when editing models with table and database sources with a very large number of client types.
 * For the background image it can be set whether it should be displayed only on the main drawing surface or also on submodel drawing surface.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.

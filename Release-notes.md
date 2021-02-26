@@ -27,6 +27,8 @@
 * [Fix] When pasting stations from the clipboard into submodels, the model could be damaged.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.
 * [Fix] For models with many submodel stations, the model properties and the model description dialogs used to take a long time to open.
+* [Fix] If an animation running at speed "Maximum" was stopped, the displayed state on the drawing surface might no longer represent the current state of the simulation.
+* [Fix] If an animation was executed in stepping mode, no clients were displayed in submodel windows.
 * [Fix] Background image was not scaled on zooming the drawing surface.
 
 ## Version 4.7.1 (2021-01-12)

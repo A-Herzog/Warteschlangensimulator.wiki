@@ -24,6 +24,7 @@
 * For the background image it can be set whether it should be displayed only on the main drawing surface or also on submodel drawing surface.
 * Slightly less memory consuming and slightly faster simulation on models with resources shared between multiple stations.
 * All external libraries used in the simulator have been updated to the latest versions.
+* [Fix] When pasting stations from the clipboard into submodels, the model could be damaged.
 * [Fix] Model check before simulation start did not detect wrong transporter to station assignments.
 * [Fix] For models with many submodel stations, the model properties and the model description dialogs used to take a long time to open.
 * [Fix] Background image was not scaled on zooming the drawing surface.

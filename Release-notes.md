@@ -30,6 +30,7 @@
 * [Fix] If an animation running at speed "Maximum" was stopped, the displayed state on the drawing surface might no longer represent the current state of the simulation.
 * [Fix] If an animation was executed in stepping mode, no clients were displayed in submodel windows.
 * [Fix] Background image was not scaled on zooming the drawing surface.
+* [Fix] When exporting models as images, background images were not taken into account.
 
 ## Version 4.7.1 (2021-01-12)
 

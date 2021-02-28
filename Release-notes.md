@@ -1,6 +1,7 @@
 ## Plans for version 4.8 (April 2021)
 
 * New station types: Note and Save and exit
+* When a client arrives at a station, the animation can now optionally be paused (breakpoints).
 * The simulator now can receive tasks also via a MQTT client.
 * When saving, files can now optionally be automatically transferred to Git repositories.
 * When branching clients by key-value, multiple matching values can now be specified per output edge.

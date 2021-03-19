@@ -1,4 +1,6 @@
-## Plans for version 4.8 (April 2021)
+## Plans for version 4.9 (June 2021)
+
+## Version 4.8.0 (2021-03-22)
 
 * New station types: Note and Save and exit
 * When a client arrives at a station, the animation can now optionally be paused (breakpoints).
@@ -30,7 +32,7 @@
 * [Fix] For models with many submodel stations, the model properties and the model description dialogs used to take a long time to open.
 * [Fix] If an animation running at speed "Maximum" was stopped, the displayed state on the drawing surface might no longer represent the current state of the simulation.
 * [Fix] If an animation was executed in stepping mode, no clients were displayed in submodel windows.
-* [Fix] Background image was not scaled on zooming the drawing surface.
+* [Fix] The background image was not scaled when zooming the drawing surface.
 * [Fix] When exporting models as images, background images were not taken into account.
 
 ## Version 4.7.1 (2021-01-12)

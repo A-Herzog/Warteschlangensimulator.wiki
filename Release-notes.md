@@ -1,6 +1,8 @@
 ## Plans for version 4.9 (June 2021)
 
-## Version 4.8.0 (2021-03-22)
+* Configuration options for heatmaps
+
+## Version 4.8.0 (2021-03-24)
 
 * New station types: Note and Save and exit
 * When a client arrives at a station, the animation can now optionally be paused (breakpoints).

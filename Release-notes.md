@@ -1,6 +1,6 @@
 ## Plans for version 4.9 (June 2021)
 
-* Configuration options for heatmaps
+* Configuration options for the appearance of heat maps on the drawing surface
 
 ## Version 4.8.0 (2021-03-24)
 

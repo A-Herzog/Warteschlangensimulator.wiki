@@ -1,7 +1,7 @@
 ## Plans for version 4.9 (June 2021)
 
 * Configuration options for the appearance of heat maps on the drawing surface
-* Information about the system load is now provided via an MQTT topic.
+* Optional output of the workload via MQTT
 
 ## Version 4.8.0 (2021-03-24)
 

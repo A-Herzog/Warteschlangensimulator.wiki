@@ -1,6 +1,7 @@
 ## Plans for version 4.9 (June 2021)
 
 * Configuration options for the appearance of heat maps on the drawing surface
+* Easier selection of the heatmap mode to be displayed
 * More Java themes for displaying the program including a dark theme
 * Optional output of the workload via MQTT
 * [Fix] Deleting layers could fail

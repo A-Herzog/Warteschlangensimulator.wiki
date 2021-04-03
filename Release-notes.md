@@ -4,6 +4,7 @@
 * Easier selection of the heatmap mode to be displayed
 * More Java themes for displaying the program including a dark theme
 * Optional output of the workload via MQTT
+* [Fix] Delays by expressions not loaded correctly at delay stations
 * [Fix] Deleting layers could fail
 
 ## Version 4.8.0 (2021-03-24)

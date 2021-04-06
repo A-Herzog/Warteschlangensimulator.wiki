@@ -2,6 +2,7 @@
 
 * Configuration options for the appearance of heat maps on the drawing surface
 * Easier selection of the heatmap mode to be displayed
+* Easier management incl. import/export options for schedules
 * More Java themes for displaying the program including a dark theme
 * Optional output of the workload via MQTT
 * [Fix] Delays by expressions not loaded correctly at delay stations

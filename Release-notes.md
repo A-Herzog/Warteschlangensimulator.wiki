@@ -4,6 +4,7 @@
 * Easier selection of the heatmap mode to be displayed
 * Easier management incl. import/export options for schedules
 * More Java themes for displaying the program including a dark theme
+* Suggestions for follow-up stations are now also generated on the basis of previous models.
 * Optional output of the workload via MQTT
 * [Fix] Delays by expressions not loaded correctly at delay stations
 * [Fix] Deleting layers could fail

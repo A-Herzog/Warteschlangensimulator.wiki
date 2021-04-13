@@ -9,6 +9,7 @@
 * Optional output of the workload via MQTT
 * [Fix] Delays by expressions not loaded correctly at delay stations
 * [Fix] Deleting layers could fail
+* [Fix] In the remote control web server, the 3D view was partially not loaded correctly.
 
 ## Version 4.8.0 (2021-03-24)
 

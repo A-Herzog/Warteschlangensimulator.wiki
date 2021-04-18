@@ -6,6 +6,7 @@
 * More Java themes for displaying the program including a dark theme
 * At split stations, client data can now optionally be transferred to the new client objects.
 * Suggestions for follow-up stations are now also generated on the basis of previous models.
+* The simulation web server can now accept models in html format.
 * Optional MQTT notifications when a simulation has been completed.
 * Optional output of the workload via MQTT
 * [Fix] Delays by expressions not loaded correctly at delay stations

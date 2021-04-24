@@ -17,6 +17,7 @@
 * [Fix] If a zoom factor greater than 100% was selected, video recording of animations did not capture the entire drawing area.
 * [Fix] When generating html- or LaTeX-based reports, percentage values could possibly be output in a corrupted form.
 * [Fix] In the remote control web server, the 3D view was partially not loaded correctly.
+* [Fix] If a termination time was set to end the simulation, the simulation was not actually ended until the next system status change after this time.
 
 ## Version 4.8.0 (2021-03-24)
 

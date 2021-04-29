@@ -4,6 +4,7 @@
 * Easier selection of the heatmap mode to be displayed
 * Easier management incl. import/export options for schedules
 * More Java themes for displaying the program including a dark theme
+* The simulation can now also accept work orders via a socket server service.
 * Apache Derby databases can now be accessed.
 * At split stations, client data can now optionally be transferred to the new client objects.
 * The parameter series function now allows storage of interval-wise summaries of long run statistics data across all models.

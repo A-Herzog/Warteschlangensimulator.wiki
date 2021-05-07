@@ -1,6 +1,6 @@
 ## Plans for version 4.9 (June 2021)
 
-* Configuration options for the appearance of heat maps on the drawing surface
+* Configuration options for the appearance of heatmaps on the drawing surface
 * Easier selection of the heatmap mode to be displayed
 * Easier management incl. import/export options for schedules
 * New supported distributions: left and right sawtooth distribution

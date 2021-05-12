@@ -24,6 +24,8 @@
 * [Fix] When generating html- or LaTeX-based reports, percentage values could possibly be output in a corrupted form.
 * [Fix] In the remote control web server, the 3D view was partially not loaded correctly.
 * [Fix] If a termination time was set to end the simulation, the simulation was not actually ended until the next system status change after this time.
+* [Fix] The dialog for creating a calculation expression script command in script input fields could not be invoked.
+* [Fix] The dialog for creating a variable query command in script input fields did not always display all variables.
 * [Fix] The warning about an outdated Java version was not displayed in all configuration variations.
 
 ## Version 4.8.0 (2021-03-24)

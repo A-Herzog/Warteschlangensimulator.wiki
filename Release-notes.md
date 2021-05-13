@@ -14,6 +14,7 @@
 * Distribution fitting (input analysis) now also supports erlang and beta distribution.
 * Suggestions for follow-up stations are now also generated on the basis of previous models.
 * Reduced memory consumption when loading and saving large csv tables.
+* Reduced memory consumption when saving large xlsx tables.
 * In scripts, outputs can now be sent to Excel via DDE.
 * Faster opening of the model properties dialog at models with very many client types
 * The simulation web server can now accept models in html format.

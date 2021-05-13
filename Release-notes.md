@@ -27,6 +27,7 @@
 * [Fix] If a termination time was set to end the simulation, the simulation was not actually ended until the next system status change after this time.
 * [Fix] The dialog for creating a calculation expression script command in script input fields could not be invoked.
 * [Fix] The dialog for creating a variable query command in script input fields did not always display all variables.
+* [Fix] The output format used for csv files was not correctly recognized by Excel with regard to umlauts, etc.
 * [Fix] The warning about an outdated Java version was not displayed in all configuration variations.
 
 ## Version 4.8.0 (2021-03-24)

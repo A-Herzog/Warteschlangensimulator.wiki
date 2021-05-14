@@ -12,6 +12,7 @@
 * At split stations, client data can now optionally be transferred to the new client objects.
 * The parameter series function now allows storage of interval-wise summaries of long run statistics data across all models.
 * Distribution fitting (input analysis) now also supports Erlang and beta distribution.
+* The dialog for converting tables for table sources is now more flexibly configurable.
 * Suggestions for follow-up stations are now also generated on the basis of previous models.
 * Reduced memory consumption when loading and saving large csv tables.
 * Reduced memory consumption when saving large xlsx tables.

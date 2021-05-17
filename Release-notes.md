@@ -7,6 +7,7 @@
 * More Java themes for displaying the program including a dark theme
 * Option to visualize recorded client paths
 * The online help can now be searched by full text search.
+* In scripts, a model-wide map object is now available for data storage and exchange.
 * The simulation can now also accept work orders via a socket server service.
 * Apache Derby databases can now be accessed.
 * At split stations, client data can now optionally be transferred to the new client objects.

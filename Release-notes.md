@@ -21,6 +21,7 @@
 * In scripts, outputs can now be sent to Excel via DDE.
 * Faster opening of the model properties dialog at models with very many client types
 * The simulation web server can now accept models in html format.
+* More meaningful error messages are now displayed when user-defined Java code cannot be compiled.
 * Optional MQTT notifications when a simulation has been completed.
 * Optional output of the workload via MQTT
 * [Fix] Delays by expressions not loaded correctly at delay stations

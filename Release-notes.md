@@ -5,6 +5,7 @@
 * Easier selection of the heatmap mode to be displayed
 * Easier management incl. import/export options for schedules
 * New supported distributions: left and right sawtooth distribution
+* The values of the global variables are now also recorded in the statistics.
 * More Java themes for displaying the program including a dark theme
 * Option to visualize recorded client paths
 * The online help can now be searched by full text search.

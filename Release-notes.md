@@ -16,6 +16,7 @@
 * At split stations, client data can now optionally be transferred to the new client objects.
 * The parameter series function now allows storage of interval-wise summaries of long run statistics data across all models.
 * Distribution fitting (input analysis) now also supports Erlang and beta distribution.
+* In the dialog for calculating expressions in the simulation context, the values of the global variables can now be viewed and changed directly.
 * The dialog for converting tables for table sources is now more flexibly configurable.
 * For action stations and button stations, individual sub-actions can now be deactivated.
 * Statistics results can now be exported from the statistics tree structure via drag&amp;drop.

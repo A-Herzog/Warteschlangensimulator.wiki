@@ -19,6 +19,7 @@
 * In the dialog for calculating expressions in the simulation context, the values of the global variables can now be viewed and changed directly.
 * The dialog for converting tables for table sources is now more flexibly configurable.
 * For action stations and button stations, individual sub-actions can now be deactivated.
+* New possible action for action stations: end simulation
 * Statistics results can now be exported from the statistics tree structure via drag&amp;drop.
 * Suggestions for follow-up stations are now also generated on the basis of previous models.
 * Reduced memory consumption when loading and saving large csv tables.

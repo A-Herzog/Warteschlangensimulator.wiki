@@ -8,6 +8,7 @@
 * The values of the global variables are now also recorded in the statistics.
 * More Java themes for displaying the program including a dark theme
 * Option to visualize recorded client paths
+* A search and replace function is now available for the entire model.
 * The online help can now be searched by full text search.
 * In scripts, a model-wide map object is now available for data storage and exchange.
 * The simulation can now also accept work orders via a socket server service.

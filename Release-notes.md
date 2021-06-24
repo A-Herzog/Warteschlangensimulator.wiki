@@ -1,4 +1,4 @@
-## Plans for version 4.9 (June 2021)
+## Version 4.9.0 (2021-06-28)
 
 * Optional charts dashboard to display charts during an animation in a separate window
 * Configuration options for the appearance of heatmaps on the drawing surface

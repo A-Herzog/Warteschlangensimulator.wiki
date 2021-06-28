@@ -1,3 +1,7 @@
+## Plan for version 5.0.0 (October 2021)
+
+* Display of the number of simulated arrivals per thread in the statistics
+
 ## Version 4.9.0 (2021-06-28)
 
 * Optional charts dashboard to display charts during an animation in a separate window

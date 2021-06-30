@@ -1,6 +1,7 @@
 ## Plan for version 5.0.0 (October 2021)
 
 * Display of the number of simulated arrivals per thread in the statistics
+* Option to directly open station edit dialog from model check dialog
 
 ## Version 4.9.0 (2021-06-28)
 

@@ -2,6 +2,7 @@
 
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog
+* Faster Java code check if code is not changed in script editor dialogs
 
 ## Version 4.9.0 (2021-06-28)
 

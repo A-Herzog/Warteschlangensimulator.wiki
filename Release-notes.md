@@ -4,6 +4,8 @@
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.
 * Faster Java code check if code is not changed in script editor dialogs
+* Linking online help and quick access search with textbook
+* [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
 
 ## Version 4.9.0 (2021-06-28)
 

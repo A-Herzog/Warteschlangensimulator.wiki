@@ -1,10 +1,12 @@
 ## Plan for version 5.0.0 (October 2021)
 
+* If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook
+* [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
 
 ## Version 4.9.0 (2021-06-28)

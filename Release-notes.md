@@ -1,5 +1,6 @@
 ## Plan for version 5.0.0 (October 2021)
 
+* Client paths can now also be visualized directly in the statistics view as Sankey diagrams.
 * If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog

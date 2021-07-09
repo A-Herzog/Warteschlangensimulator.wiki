@@ -1,5 +1,6 @@
 ## Plan for version 5.0.0 (October 2021)
 
+* External classes can now be imported directly into user-defined Java code.
 * Client paths can now also be visualized directly in the statistics view as Sankey diagrams.
 * If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.

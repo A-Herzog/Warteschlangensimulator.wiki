@@ -8,6 +8,7 @@
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.
 * Display of multiple pie charts on one page in the statistics to visualize the utilization of the operator groups
+* Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook
 * [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.

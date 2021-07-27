@@ -2,6 +2,7 @@
 
 * External classes can now be imported directly into user-defined Java code.
 * It is now possible to simulate all models in a directory directly via the graphical user interface or to apply a filter script to all statistical data in a directory.
+* Glossary in online help
 * Client paths can now also be visualized directly in the statistics view as Sankey diagrams.
 * If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.

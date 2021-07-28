@@ -6,6 +6,7 @@
 * Client paths can now also be visualized directly in the statistics view as Sankey diagrams.
 * If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.
+* Displaying the skewness of a distribution in the probability distribution editor
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.

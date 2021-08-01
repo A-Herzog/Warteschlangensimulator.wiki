@@ -9,6 +9,7 @@
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.
 * In the statistics view, the skewness of all recorded data series is now also displayed.
 * Displaying the skewness of a distribution in the probability distribution editor
+* In the calculator dialog, random numbers can now be generated according to the selected probability distribution.
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.

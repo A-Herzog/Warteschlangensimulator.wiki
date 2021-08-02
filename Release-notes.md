@@ -14,6 +14,7 @@
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.
 * Display of multiple pie charts on one page in the statistics to visualize the time parts per client group and the utilization of the operator groups
+* Simulation data animation displays can now also be formatted as time data.
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook

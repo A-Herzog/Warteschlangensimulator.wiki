@@ -21,6 +21,7 @@
 * Display station IDs on simulation abort error messages for errors in user-defined script code.
 * [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.
 * [Fix] Negative values could not be recorded at stations for recording user-defined statistics values.
+* [Fix] When checking for potentially dangerous data when loading models, not all station types where script code can be used have been considered so far.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
 
 ## Version 4.9.0 (2021-06-28)

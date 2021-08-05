@@ -18,6 +18,7 @@
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook
+* Display station IDs on simulation abort error messages for errors in user-defined script code.
 * [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.
 * [Fix] Negative values could not be recorded at stations for recording user-defined statistics values.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.

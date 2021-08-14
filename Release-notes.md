@@ -25,6 +25,7 @@
 * [Fix] Negative values could not be recorded at stations for recording user-defined statistics values.
 * [Fix] When checking for potentially dangerous data when loading models, not all station types where script code can be used have been considered so far.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
+* [Fix] Statusbar simulation time label not always updated in stepping mode
 
 ## Version 4.9.0 (2021-06-28)
 

@@ -12,6 +12,7 @@
 * Listing of the output files generated during the simulation in the statistics view
 * For file output stations, it is now possible to select whether new data should be appended to an existing file or whether the file should be overwritten.
 * In the calculator dialog, random numbers can now be generated according to the selected probability distribution.
+* A user-defined heading for the outputs can now be defined at output stations.
 * Display of the number of simulated arrivals per thread in the statistics
 * Option to directly open station edit dialog from model check dialog
 * For user-defined Java code, the imports to be used can now be configured.

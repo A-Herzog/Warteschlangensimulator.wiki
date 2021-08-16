@@ -11,6 +11,7 @@
 * Displaying the skewness of a distribution in the probability distribution editor
 * Listing of the output files generated during the simulation in the statistics view
 * For file output stations, it is now possible to select whether new data should be appended to an existing file or whether the file should be overwritten.
+* An optional script for outputting a heading can now be defined at script file output stations.
 * In the calculator dialog, random numbers can now be generated according to the selected probability distribution.
 * A user-defined heading for the outputs can now be defined at output stations.
 * Display of the number of simulated arrivals per thread in the statistics

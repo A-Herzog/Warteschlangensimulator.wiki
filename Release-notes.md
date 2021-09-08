@@ -20,6 +20,7 @@
 * Running animations can now be paused via script code.
 * Display of multiple pie charts on one page in the statistics to visualize the time parts per client group and the utilization of the operator groups
 * Simulation data animation displays can now also be formatted as time data.
+* New command-line command for time-limited simulation
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook

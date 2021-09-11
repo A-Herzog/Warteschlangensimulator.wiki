@@ -7,6 +7,7 @@
 * Client paths can now also be visualized directly in the statistics view as Sankey diagrams.
 * If multiple repetitions are performed within a simulation, confidence intervals determined on this basis are now output.
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.
+* User-defined statistics values can now optionally be recorded continuously over time.
 * In the statistics view, the skewness of all recorded data series is now also displayed.
 * Displaying the skewness of a distribution in the probability distribution editor
 * Listing of the output files generated during the simulation in the statistics view

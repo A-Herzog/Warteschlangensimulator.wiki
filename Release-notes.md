@@ -124,7 +124,7 @@
 * [Fix]  Simulation terminated not always correctly.
 * [Fix] The user-defined colors for the client types were not used in all diagrams.
 
-## Version 4.7 (2021-01-04)
+## Version 4.7.0 (2021-01-04)
 
 * New station types: Batch counter, Output (Log)
 * At script station the Java code can access methods in external class files now. In addition, (deactivated by default) external programs can be called.

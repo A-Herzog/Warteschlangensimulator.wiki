@@ -9,6 +9,7 @@
 * Based on repeated simulations, confidence intervals for state indicators can now also be output.
 * User-defined statistics values can now optionally be recorded continuously over time.
 * In the statistics view, the skewness of all recorded data series is now also displayed.
+* It is now possible to configure the length of the frequency distribution for recording the values from client data fields and for user-defined statistics entries separately from the length of the frequency distributions for time indicators.
 * Displaying the skewness of a distribution in the probability distribution editor
 * Listing of the output files generated during the simulation in the statistics view
 * For file output stations, it is now possible to select whether new data should be appended to an existing file or whether the file should be overwritten.

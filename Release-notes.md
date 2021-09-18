@@ -30,6 +30,7 @@
 * [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.
 * [Fix] Negative values could not be recorded at stations for recording user-defined statistics values.
 * [Fix] When checking for potentially dangerous data when loading models, not all station types where script code can be used have been considered so far.
+* [Fix] If a parameter series or an optimization for an invalid model was to be executed, the execution was denied but partially no error message was shown.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
 * [Fix] Statusbar simulation time label not always updated in stepping mode
 

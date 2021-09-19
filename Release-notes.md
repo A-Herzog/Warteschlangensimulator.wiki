@@ -33,8 +33,8 @@
 * [Fix] If a parameter series or an optimization for an invalid model was to be executed, the execution was denied but partially no error message was shown.
 * [Fix] Until now, the number of arrivals was one too low in the warm-up phase and one too high in the regular simulation.
 * [Fix] Statusbar simulation time label not always updated in stepping mode
-* [Fix] When closing a "Simulation data as text" edit dialog, the entered Java code was not automatically checked.
-* [Fix] "Simulation data as text" elements could not output line breaks until now.
+* [Fix] When closing a "Script results as text" edit dialog, the entered Java code was not automatically checked.
+* [Fix] "Script results as text" elements could not output line breaks until now.
 
 ## Version 4.9.0 (2021-06-28)
 

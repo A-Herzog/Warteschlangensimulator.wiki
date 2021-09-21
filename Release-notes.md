@@ -35,6 +35,7 @@
 * [Fix] Statusbar simulation time label not always updated in stepping mode
 * [Fix] When closing a "Script results as text" edit dialog, the entered Java code was not automatically checked.
 * [Fix] "Script results as text" elements could not output line breaks until now.
+* [Fix] If a model using external client sources was repeatedly simulated, an incorrect number of client arrivals was sometimes displayed in the status bar during the simulation.
 
 ## Version 4.9.0 (2021-06-28)
 

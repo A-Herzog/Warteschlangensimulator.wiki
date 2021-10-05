@@ -27,6 +27,7 @@
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook
 * Display station IDs on simulation abort error messages for errors in user-defined script code.
+* The statistics remarks function now displays warnings when many values have been clipped during the collection of frequency distributions.
 * [Fix] If a simulation was parallelized over multiple CPU cores, the maximum values for times given in the statistics could be too low.
 * [Fix] Negative values could not be recorded at stations for recording user-defined statistics values.
 * [Fix] When checking for potentially dangerous data when loading models, not all station types where script code can be used have been considered so far.

@@ -24,6 +24,7 @@
 * Simulation data animation displays can now also be formatted as time data.
 * New command-line command for time-limited simulation
 * When recording runtime statistics values, it is now possible to set whether the last, incomplete interval should be recorded or not.
+* Additional possible format for output values in the parameter series table: percent values.
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * Linking online help and quick access search with textbook

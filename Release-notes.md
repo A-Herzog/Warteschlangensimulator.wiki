@@ -27,6 +27,7 @@
 * Additional possible format for output values in the parameter series table: percent values.
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
+* In the case of a single-core simulation, the statistics view now displays the exact simulated time respectively the time recorded in the statistics.
 * Linking online help and quick access search with textbook
 * Display station IDs on simulation abort error messages for errors in user-defined script code.
 * The statistics remarks function now displays warnings when many values have been clipped during the collection of frequency distributions.

@@ -1,4 +1,4 @@
-## Plan for version 5.0.0 (October 2021)
+## Plan for version 5.0.0 (November 2021)
 
 * External classes can now be imported directly into user-defined Java code.
 * It is now possible to simulate all models in a directory directly via the graphical user interface or to apply a filter script to all statistical data in a directory.
@@ -28,6 +28,7 @@
 * Lower memory consumption when using gamma distribution
 * Faster Java code check if code is not changed in script editor dialogs
 * In the case of a single-core simulation, the statistics view now displays the exact simulated time respectively the time recorded in the statistics.
+* Texts on the drawing surface can now be given a background color.
 * Linking online help and quick access search with textbook
 * Display station IDs on simulation abort error messages for errors in user-defined script code.
 * The statistics remarks function now displays warnings when many values have been clipped during the collection of frequency distributions.

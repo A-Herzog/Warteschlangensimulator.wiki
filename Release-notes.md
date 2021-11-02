@@ -1,4 +1,4 @@
-## Plan for version 5.0.0 (November 2021)
+## Version 5.0.0 (2021-11-03)
 
 * External classes can now be imported directly into user-defined Java code.
 * It is now possible to simulate all models in a directory directly via the graphical user interface or to apply a filter script to all statistical data in a directory.

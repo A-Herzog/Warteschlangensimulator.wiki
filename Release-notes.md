@@ -1,3 +1,9 @@
+## Plans for version 5.1.0 (Spring 2022)
+
+* In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
+* In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
+* Linking online help and quick access search with textbook
+
 ## Version 5.0.0 (2021-11-03)
 
 * External classes can now be imported directly into user-defined Java code.

@@ -1,6 +1,7 @@
 ## Plans for version 5.1.0 (Spring 2022)
 
 * In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
+* Functions for accessing the clients waiting at a process station via scripts
 * In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
 * Linking online help and quick access search with textbook
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.

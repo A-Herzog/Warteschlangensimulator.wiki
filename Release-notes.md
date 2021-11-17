@@ -4,6 +4,7 @@
 * Functions for accessing the clients waiting at a process station via scripts
 * In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
 * Linking online help and quick access search with textbook
+* The list of client at a station can now be copied or saved directly from the simulation data dialog.
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.
 
 ## Version 5.0.0 (2021-11-03)

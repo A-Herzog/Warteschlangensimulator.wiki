@@ -1,5 +1,6 @@
 ## Plans for version 5.1.0 (Spring 2022)
 
+* Option to record the total time a client spends at a station (sum over repeated visits)
 * In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
 * Functions for accessing the clients waiting at a process station via scripts
 * At table sources now optionally the format of the table can be specified directly, so that no previous preprocessing is required for the table.

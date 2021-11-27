@@ -8,6 +8,7 @@
 * In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
 * Linking online help and quick access search with textbook
 * The list of client at a station can now be copied or saved directly from the simulation data dialog.
+* Faster display of single-step logging output for models with an extremely large number of events at a single time step
 * [Fix] If "ClientData" was entered as assignment target at variable assignment stations, exceptions occurred.
 * [Fix] Missing command for pause animation in Java scripting interface class.
 * [Fix] First cell not read correctly from csv files using a byte ordner mark symbol.

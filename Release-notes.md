@@ -7,6 +7,7 @@
 * At table sources now optionally the format of the table can be specified directly, so that no previous preprocessing is required for the table.
 * In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
 * In the edit dialogs of multi sources and split stations, the client type records can now be loaded from tables.
+* Processing, delay and setup times can now be loaded from tables in the corresponding edit dialogs.
 * Linking online help and quick access search with textbook
 * The list of client at a station can now be copied or saved directly from the simulation data dialog.
 * Faster display of single-step logging output for models with an extremely large number of events at a single time step

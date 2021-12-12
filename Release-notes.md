@@ -14,7 +14,7 @@
 * Memory usage improvements when recording long-run statistics
 * [Fix] If "ClientData" was entered as assignment target at variable assignment stations, exceptions occurred.
 * [Fix] Missing command for pause animation in Java scripting interface class.
-* [Fix] First cell not read correctly from csv files using a byte ordner mark symbol.
+* [Fix] First cell not read correctly from csv files using a byte order mark symbol.
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.
 
 ## Version 5.0.0 (2021-11-03)

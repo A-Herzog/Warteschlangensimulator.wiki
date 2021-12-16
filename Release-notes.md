@@ -11,11 +11,13 @@
 * From the parameter series view, the runtime statistics data of all models can now be saved collectively in a table.
 * Linking online help and quick access search with textbook
 * The list of clients at a station can now be copied or saved directly from the simulation data dialog.
+* If an optimization is cancelled before completion, the program now offers to save the best result so far.
 * Faster display of single-step logging output for models with an extremely large number of events at a single time step
 * Memory usage improvements when recording long-run statistics
 * [Fix] If "ClientData" was entered as assignment target at variable assignment stations, exceptions occurred.
 * [Fix] Missing command for pause animation in Java scripting interface class.
 * [Fix] First cell not read correctly from csv files using a byte order mark symbol.
+* [Fix] If an optimization based on a genetic algorithm was cancelled, the process did not stop immediately in all cases.
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.
 
 ## Version 5.0.0 (2021-11-03)

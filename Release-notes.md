@@ -12,6 +12,7 @@
 * Linking online help and quick access search with textbook
 * The list of clients at a station can now be copied or saved directly from the simulation data dialog.
 * If an optimization is cancelled before completion, the program now offers to save the best result so far.
+* A timeout can now optionally be defined for individual simulations within an optimization.
 * Faster display of single-step logging output for models with an extremely large number of events at a single time step
 * Memory usage improvements when recording long-run statistics
 * [Fix] If "ClientData" was entered as assignment target at variable assignment stations, exceptions occurred.

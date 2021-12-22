@@ -4,6 +4,7 @@
 * In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
 * Animations can now be paused after the last event, before switching to the statistics view, so that the station data can be viewed again just before the end of the simulation.
 * Functions for accessing the clients waiting at a process station via scripts
+* New script command for delayed scheduling of script execution at a station
 * At table sources now optionally the format of the table can be specified directly, so that no previous preprocessing is required for the table.
 * In the edit dialog for a table source, a preview of the table to be loaded can now be displayed directly.
 * In the edit dialogs of multi sources and split stations, the client type records can now be loaded from tables.

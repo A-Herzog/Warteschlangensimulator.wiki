@@ -2,6 +2,7 @@
 
 * Option to record the total time a client spends at a station (sum over repeated visits)
 * In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
+* Client arrivals can now also be defined as number values per interval.
 * Animations can now be paused after the last event, before switching to the statistics view, so that the station data can be viewed again just before the end of the simulation.
 * Functions for accessing the clients waiting at a process station via scripts
 * New script command for delayed scheduling of script execution at a station

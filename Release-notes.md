@@ -22,6 +22,7 @@
 * [Fix] First cell not read correctly from csv files using a byte order mark symbol.
 * [Fix] If an optimization based on a genetic algorithm was cancelled, the process did not stop immediately in all cases.
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.
+* [Fix] At Save and Exit stations the client data field with the highest index was not saved.
 
 ## Version 5.0.0 (2021-11-03)
 

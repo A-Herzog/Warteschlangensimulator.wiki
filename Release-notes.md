@@ -13,6 +13,7 @@
 * Processing, delay and setup times can now be loaded from tables in the corresponding edit dialogs.
 * From the parameter series view, the runtime statistics data of all models can now be saved collectively in a table.
 * In the parameter series view individual models can be disabled.
+* Models can now be exported in GraphViz diagram format.
 * Linking online help and quick access search with textbook
 * There is now a dialog for converting key-value tables created at a save+exit station into normal tables.
 * The list of clients at a station can now be copied or saved directly from the simulation data dialog.

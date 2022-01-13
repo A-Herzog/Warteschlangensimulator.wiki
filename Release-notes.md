@@ -16,6 +16,7 @@
 * Models can now be exported in GraphViz diagram format.
 * Linking online help and quick access search with textbook
 * There is now a dialog for converting key-value tables created at a save+exit station into normal tables.
+* Models can now also be exported as image files etc. via command line.
 * The list of clients at a station can now be copied or saved directly from the simulation data dialog.
 * If an optimization is cancelled before completion, the program now offers to save the best result so far.
 * A timeout can now optionally be defined for individual simulations within an optimization.

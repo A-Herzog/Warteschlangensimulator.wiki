@@ -1,8 +1,9 @@
-## Plans for version 5.1.0 (Spring 2022)
+## Plans for version 5.1.0 (March 2022)
 
 * Option to record the total time a client spends at a station (sum over repeated visits)
 * Optional priority-based determination of the release order of clients at hold stations
 * In the statistics view, the excess kurtosis of all recorded data series is now also displayed.
+* Recording of average and maximum throughput (in client arrivals per time unit) at all stations
 * Client arrivals can now also be defined as number values per interval.
 * Animations can now be paused after the last event, before switching to the statistics view, so that the station data can be viewed again just before the end of the simulation.
 * Functions for accessing the clients waiting at a process station via scripts

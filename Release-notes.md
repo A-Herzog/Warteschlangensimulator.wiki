@@ -23,6 +23,7 @@
 * A timeout can now optionally be defined for individual simulations within an optimization.
 * Faster display of single-step logging output for models with an extremely large number of events at a single time step
 * Memory usage improvements when recording long-run statistics
+* A Warteschlangensimulator installation can now be copied directly to another directory as a portable version.
 * [Fix] If "ClientData" was entered as assignment target at variable assignment stations, exceptions occurred.
 * [Fix] Missing command for pause animation in Java scripting interface class.
 * [Fix] First cell not read correctly from csv files using a byte order mark symbol.

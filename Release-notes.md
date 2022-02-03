@@ -13,6 +13,7 @@
 * In the edit dialogs of multi sources and split stations, the client type records can now be loaded from tables.
 * Processing, delay and setup times can now be loaded from tables in the corresponding edit dialogs.
 * From the parameter series view, the runtime statistics data of all models can now be saved collectively in a table.
+* H2 databases can now be accessed.
 * In the parameter series view individual models can be disabled.
 * Diagrams on the drawing durface can now optionally display y-axis range labels.
 * Models can now be exported in GraphViz diagram format.

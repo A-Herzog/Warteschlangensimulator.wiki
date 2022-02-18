@@ -16,6 +16,7 @@
 * H2 databases can now be accessed.
 * In the parameter series view individual models can be disabled.
 * The interleaving times at process stations are now also recorded on basis of dynamically created batches on the station.
+* In text element html entities and LaTeX symbols for greek letters interpreted now.
 * Diagrams on the drawing durface can now optionally display y-axis range labels.
 * Models can now be exported in GraphViz diagram format.
 * Linking online help and quick access search with textbook

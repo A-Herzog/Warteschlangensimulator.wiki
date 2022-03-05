@@ -1,4 +1,4 @@
-## Plans for version 5.1.0 (2022-03-07)
+## Version 5.1.0 (2022-03-07)
 
 * Option to record the total time a client spends at a station (sum over repeated visits)
 * Optional priority-based determination of the release order of clients at hold stations

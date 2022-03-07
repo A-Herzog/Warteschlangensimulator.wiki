@@ -1,3 +1,7 @@
+## Plans for version 5.2.0 (summer 2022)
+
+* New calculation commands for counting density and random numbers of the Zeta distribution.
+
 ## Version 5.1.0 (2022-03-07)
 
 * Option to record the total time a client spends at a station (sum over repeated visits)

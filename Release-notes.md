@@ -1,6 +1,7 @@
 ## Plans for version 5.2.0 (summer 2022)
 
 * New calculation commands for counting density and random numbers of the Zeta distribution.
+* New fly out zoom function
 
 ## Version 5.1.0 (2022-03-07)
 

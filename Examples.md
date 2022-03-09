@@ -124,6 +124,11 @@ Additionally there is a model generator (also available from the file menu; just
 
 ***
 
+### Effects of rework on the residence times
+![Effects of rework on the residence times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Rework.png)
+
+***
+
 ### Releasing clients based on Javascript
 ![Releasing clients based on Javascript](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_HoldJS.png)
 
@@ -139,8 +144,8 @@ Additionally there is a model generator (also available from the file menu; just
 
 ***
 
-### Two separate queues with jockeying
-![Two separate queues with jockeying](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Jockeying.png)
+### Queues with jockeying
+![Queues with jockeying](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Jockeying.png)
 
 ***
 

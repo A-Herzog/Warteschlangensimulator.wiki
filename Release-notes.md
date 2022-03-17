@@ -1,5 +1,6 @@
 ## Plans for version 5.2.0 (summer 2022)
 
+* New supported distribution: Levy distribution
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
 * New fly out zoom function
 

@@ -3,6 +3,7 @@
 * New supported distribution: Levy distribution
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
 * New fly out zoom function
+* [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
 
 ## Version 5.1.0 (2022-03-07)
 

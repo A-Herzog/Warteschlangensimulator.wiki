@@ -1,6 +1,7 @@
 ## Plans for version 5.2.0 (summer 2022)
 
 * The discrete probability distributions can now also be used in the distribution editor.
+* At hold (script) stations it is now possible to set whether the script should be executed at every system state change or only at a client arrival.
 * New supported distribution: Levy distribution
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
 * In the statistics view, individual pages can now be bookedmarked.

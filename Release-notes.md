@@ -7,6 +7,7 @@
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
+* [Fix] During the warm-up phase of a simulation, the safeguard  function for limiting the maximum number of clients in the system was not yet active.
 
 ## Version 5.1.0 (2022-03-07)
 

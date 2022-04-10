@@ -2,6 +2,7 @@
 
 * The discrete probability distributions can now also be used in the distribution editor.
 * The number of clients in service process is now also recorded.
+* The number of busy operators in total over all operator groups is now also recorded.
 * At hold (script) stations it is now possible to set whether the script should be executed at every system state change or only at a client arrival.
 * New supported distribution: Levy distribution
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.

@@ -7,6 +7,7 @@
 * At hold (script) stations it is now possible to set whether the script should be executed at every system state change or only at a client arrival.
 * New supported distribution: Levy distribution
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
+* Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.

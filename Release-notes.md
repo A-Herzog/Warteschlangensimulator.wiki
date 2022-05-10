@@ -6,6 +6,7 @@
 * The number of busy operators in total over all operator groups is now also recorded.
 * At hold (script) stations it is now possible to set whether the script should be executed at every system state change or only at a client arrival.
 * New supported distribution: Levy distribution
+* New calculation command for generating random numbers according to user-defined distributions
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.

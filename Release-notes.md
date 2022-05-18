@@ -11,9 +11,11 @@
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
+* Image can not be imported in models via the file menu.
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
 * [Fix] During the warm-up phase of a simulation, the safeguard  function for limiting the maximum number of clients in the system was not yet active.
 * [Fix] At some animation elements fonts were displayed at zoom levels not equal to 100% in wrong sizes.
+* [Fix] In some cases, images in picture elements were displayed with wrong aspect ratio.
 
 ## Version 5.1.0 (2022-03-07)
 

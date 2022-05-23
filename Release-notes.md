@@ -8,6 +8,7 @@
 * New supported distributions: Levy distribution and discrete uniform distribution
 * New calculation command for generating random numbers according to user-defined distributions
 * New calculation commands for counting density and random numbers of the negative binomial and the Zeta distribution.
+* More options for triggering and processing signals.
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function

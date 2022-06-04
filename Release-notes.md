@@ -15,6 +15,7 @@
 * New fly out zoom function
 * Image can not be imported in models via the file menu.
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
+* [Fix] The resource priority set at a process station was not correctly taken into account if it was a constant value.
 * [Fix] During the warm-up phase of a simulation, the safeguard  function for limiting the maximum number of clients in the system was not yet active.
 * [Fix] At some animation elements fonts were displayed at zoom levels not equal to 100% in wrong sizes.
 * [Fix] In some cases, images in picture elements were displayed with wrong aspect ratio.

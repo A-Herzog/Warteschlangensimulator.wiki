@@ -13,6 +13,7 @@
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
+* More display options for the drawing canvas grid
 * Image can not be imported in models via the file menu.
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
 * [Fix] The resource priority set at a process station was not correctly taken into account if it was a constant value.

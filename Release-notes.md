@@ -15,6 +15,7 @@
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
+* More configuration options in model generator dialog
 * New possible time base value: days
 * An overview of which operator group is used at which stations can now be displayed in the model properties dialog.
 * More display options for the drawing canvas grid

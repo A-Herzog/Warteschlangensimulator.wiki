@@ -13,6 +13,7 @@
 * More options for triggering and processing signals.
 * The distribution editor now also displays the mode value of the configured probability distribution.
 * Simple Markdown formatting can now be used in text elements.
+* Custom colors can now optionally be specified for individual connecting edges.
 * Variances can now also optionally be captured according to the Welford online algorithm.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function

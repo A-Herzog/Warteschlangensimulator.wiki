@@ -28,6 +28,7 @@ An **overview of the features** including some **screenshots** can be found on t
 * [[Troubleshooting|Troubleshooting]]
 * [[License of Warteschlangensimulator|License]]
 * [[Release notes|Release notes]]
+* [[Supported platforms|Supported platforms]]
 
 ## For developers
 

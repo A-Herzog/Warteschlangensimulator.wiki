@@ -4,8 +4,8 @@ Warteschlangensimulator has been officially tested in the following constellatio
 
 | CPU architecture | Operating system | CLI mode | GUI mode | Tested Java environments
 | --- | --- | --- | --- | --- |
-| AMD/Intel 64 bit (x64) | Windows 10 or 11 | yes | yes | Eclipse Temurin, IBM Semeru (OpenJ9), GraalVM CE, Amazon Corretto, Microsoft OpenJDK, Zulu OpenJDK
-| AMD/Intel 32 bit (x32) | Windows 10 or 11 | yes | yes | AdoptOpenJDK
+| AMD/Intel 64 bit (x64) | Windows 7-11 | yes | yes | Eclipse Temurin, IBM Semeru (OpenJ9), GraalVM CE, Amazon Corretto, Microsoft OpenJDK, Zulu OpenJDK
+| AMD/Intel 32 bit (x32) | Windows 7-11 | yes | yes | AdoptOpenJDK
 | AMD/Intel 64 bit (x64) | Linux (Ubuntu, Cent OS)  | yes | yes | OpenJDK via repository
 | ARM 32 bit (ARM32) | Linux (Raspberry Pi OS) | yes | yes | OpenJDK via repository
 | ARM 64 bit (ARM64) | Linux (Raspberry Pi OS) | yes | yes | OpenJDK via repository

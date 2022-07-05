@@ -21,6 +21,7 @@
 * New possible time base value: days
 * An overview of which operator group is used at which stations can now be displayed in the model properties dialog.
 * More display options for the drawing canvas grid
+* Improved detection of installed Java environments in the startup program for Windows.
 * Reduced memory consumption when displaying animations of models with very many simultaneously active clients
 * Image can not be imported in models via the file menu.
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.

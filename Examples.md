@@ -149,6 +149,16 @@ Additionally there is a model generator (also available from the file menu; just
 
 ***
 
+### Effect of the queueing discipline
+![Effect of the queueing discipline](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_QueueingDiscipline.png)
+
+***
+
+### Shiftplans
+![Shiftplans](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Shiftplan.png)
+
+***
+
 ### Poisson arrivals see time averages
 ![Poisson arrivals see time averages](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PASTA.png)
 
@@ -156,3 +166,8 @@ Additionally there is a model generator (also available from the file menu; just
 
 ### Central limit theorem
 ![Central limit theorem](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ZentralerGrenzwertsatz.png)
+
+***
+
+### Hitchhiker's Paradoxon
+![Hitchhiker's Paradoxon](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BusStoppParadoxon.png)

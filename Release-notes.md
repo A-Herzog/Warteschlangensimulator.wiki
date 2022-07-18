@@ -4,6 +4,7 @@
 * The discrete probability distributions can now also be used in the distribution editor.
 * The number of clients in service process is now also recorded.
 * New statistics page: Dashboard
+* During an animation that has not yet been completed, statistical data on the simulation steps performed so far can now be displayed.
 * The number of busy operators in total over all operator groups is now also recorded.
 * At hold (script) stations it is now possible to set whether the script should be executed at every system state change or only at a client arrival.
 * New supported distributions: Levy distribution and discrete uniform distribution
@@ -23,7 +24,8 @@
 * More display options for the drawing canvas grid
 * Improved detection of installed Java environments in the startup program for Windows.
 * Reduced memory consumption when displaying animations of models with very many simultaneously active clients
-* Image can not be imported in models via the file menu.
+* The glossary has been extended and is now also available as a pdf.
+* Images can now be imported in models via the file menu.
 * [Fix] If batch or separate stations were used in a sub model, the recorded number of clients in the sub model could have been incorrect.
 * [Fix] The resource priority set at a process station was not correctly taken into account if it was a constant value.
 * [Fix] During the warm-up phase of a simulation, the safeguard  function for limiting the maximum number of clients in the system was not yet active.

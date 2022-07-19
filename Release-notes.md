@@ -16,6 +16,7 @@
 * Simple Markdown formatting can now be used in text elements.
 * Custom colors can now optionally be specified for individual connecting edges.
 * Variances can now also optionally be captured according to the Welford online algorithm.
+* After premature cancellation of a simulation or animation, the incomplete statistics results can now optionally be displayed.
 * In the statistics view, individual pages can now be bookmarked.
 * New fly out zoom function
 * More configuration options in model generator dialog

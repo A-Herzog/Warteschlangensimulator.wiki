@@ -22,6 +22,7 @@
 * More configuration options in model generator dialog
 * New possible time base value: days
 * An overview of which operator group is used at which stations can now be displayed in the model properties dialog.
+* More formatting options for the axes of charts on the drawing surface
 * More display options for the drawing canvas grid
 * Improved detection of installed Java environments in the startup program for Windows.
 * Reduced memory consumption when displaying animations of models with very many simultaneously active clients

@@ -1,4 +1,4 @@
-## Plans for version 5.2.0 (August 2022)
+## Version 5.2.0 (2022-08-08)
 
 * At process stations, clients of the same type can now optionally be automatically grouped into campaigns.
 * The discrete probability distributions can now also be used in the distribution editor.

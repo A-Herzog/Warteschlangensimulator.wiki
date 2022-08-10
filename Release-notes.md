@@ -1,3 +1,8 @@
+## Plans for version 5.3.0 (Winter 2022/2023)
+
+* When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
+* [Fix] When centering the model, the zoom factor was previously taken into account incorrectly.
+
 ## Version 5.2.0 (2022-08-08)
 
 * At process stations, clients of the same type can now optionally be automatically grouped into campaigns.

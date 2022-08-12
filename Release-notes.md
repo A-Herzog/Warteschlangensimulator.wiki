@@ -1,5 +1,6 @@
 ## Plans for version 5.3.0 (Winter 2022/2023)
 
+* Spell checking for model descriptions, text elements etc.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * [Fix] When centering the model, the zoom factor was previously taken into account incorrectly.
 

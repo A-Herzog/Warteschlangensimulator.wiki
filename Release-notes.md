@@ -1,5 +1,6 @@
 ## Plans for version 5.3.0 (Winter 2022/2023)
 
+* Arrivals can now also be defined at sources via interval-dependent inter-arrival times.
 * Spell checking for model descriptions, text elements etc.
 * Option to move elements on the drawing surface with one axis locked.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.

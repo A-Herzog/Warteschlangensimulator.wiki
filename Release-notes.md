@@ -2,6 +2,7 @@
 
 * New station type: Duplicate and Teleport
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times.
+* At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
 * Option to move elements on the drawing surface with one axis locked.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.

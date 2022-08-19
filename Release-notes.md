@@ -1,7 +1,7 @@
 ## Plans for version 5.3.0 (Winter 2022/2023)
 
 * New station types: Duplicate and Teleport station and Alarm station
-* Arrivals can now also be defined at sources via interval-dependent inter-arrival times.
+* Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
 * Option to move elements on the drawing surface with one axis locked.

@@ -2,6 +2,7 @@
 
 * New station types: Duplicate and Teleport station and Alarm station
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
+* User-defined functions can now be defined for use in calculation expressions.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
 * New logic calculation commands

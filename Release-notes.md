@@ -5,6 +5,7 @@
 * User-defined functions can now be defined for use in calculation expressions.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
+* There is now an additional lecturer's guide help document available.
 * New logic calculation commands
 * Option to move elements on the drawing surface with one axis locked.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.

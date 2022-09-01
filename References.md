@@ -17,6 +17,11 @@ All reference files are in **pdf** file format. These files can be opend in any 
 
 (Note: There is also a built-in **interactive tutorial** available in Warteschlangensimulator directly from the help menu.)
 
+## Lecturer's guide
+
+* [Lecturer's guide](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-LecturersGuide-en.pdf) (pdf, English)
+* [Informationen für Dozenten](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-LecturersGuide-de.pdf) (pdf, German)
+
 ## Description of all stations available for modeling
 
 * [Element reference for Warteschlangensimulator](https://a-herzog.github.io/Warteschlangensimulator/Warteschlangensimulator-Reference-en.html) (web page, English)

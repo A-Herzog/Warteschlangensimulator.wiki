@@ -1,6 +1,6 @@
 ## Plans for version 5.3.0 (Winter 2022/2023)
 
-* New station types: Duplicate and Teleport station, Decide and Teleport station and Alarm station
+* New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * User-defined functions can now be defined for use in calculation expressions.
 * At action stations, playing a sound can now also be defined as an action.

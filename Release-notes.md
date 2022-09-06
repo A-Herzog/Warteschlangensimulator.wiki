@@ -3,6 +3,7 @@
 * New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * User-defined functions can now be defined for use in calculation expressions.
+* pdf and docx reports can now be user-defined customized.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
 * There is now an additional lecturer's guide help document available.

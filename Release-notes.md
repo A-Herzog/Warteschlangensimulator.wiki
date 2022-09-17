@@ -8,6 +8,7 @@
 * Spell checking for model descriptions, text elements etc.
 * There is now an additional lecturer's guide help document available.
 * New logic calculation commands
+* If a simulation run is stored in a text-based log file, it is now possible to configure that only a configurable number of last lines is to be saved.
 * Option to move elements on the drawing surface with one axis locked.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * [Fix] For closed queueing networks where all clients arrive at time 0, the number of clients in the system was not correctly recorded in the statistics.

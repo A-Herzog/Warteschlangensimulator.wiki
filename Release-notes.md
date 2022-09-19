@@ -1,4 +1,4 @@
-## Plans for version 5.3.0 (Winter 2022/2023)
+## Plans for version 5.3.0 (December 2022)
 
 * New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.

@@ -12,6 +12,7 @@
 * Option to move elements on the drawing surface with one axis locked.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * [Fix] For closed queueing networks where all clients arrive at time 0, the number of clients in the system was not correctly recorded in the statistics.
+* [Fix] If the icon or the color for a client type was changed within a submodel, this was not correctly transferred to the model.
 * [Fix] When centering the model, the zoom factor was previously taken into account incorrectly.
 
 ## Version 5.2.0 (2022-08-08)

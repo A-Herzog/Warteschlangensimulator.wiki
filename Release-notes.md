@@ -11,6 +11,7 @@
 * If a simulation run is stored in a text-based log file, it is now possible to configure that only a configurable number of last lines is to be saved.
 * Option to move elements on the drawing surface with one axis locked.
 * More options for editing the entries are now available in the schedules editor.
+* In the parameter series list, individual models can now be specifically simulated.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * [Fix] For closed queueing networks where all clients arrive at time 0, the number of clients in the system was not correctly recorded in the statistics.
 * [Fix] If the icon or the color for a client type was changed within a submodel, this was not correctly transferred to the model.

@@ -1,6 +1,7 @@
 ## Plans for version 5.3.0 (December 2022)
 
 * New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
+* Optional timeout at seize stations
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * User-defined functions can now be defined for use in calculation expressions.
 * pdf and docx reports can now be user-defined customized.

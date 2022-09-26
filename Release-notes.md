@@ -17,6 +17,7 @@
 * [Fix] For closed queueing networks where all clients arrive at time 0, the number of clients in the system was not correctly recorded in the statistics.
 * [Fix] In the model properties dialog, simulation end times greater than 70 years were not saved correctly.
 * [Fix] If the icon or the color for a client type was changed within a submodel, this was not correctly transferred to the model.
+* [Fix] In the waiting and service times tables in the statistics the residence times were missing.
 * [Fix] When centering the model, the zoom factor was previously taken into account incorrectly.
 
 ## Version 5.2.0 (2022-08-08)

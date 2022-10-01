@@ -6,6 +6,7 @@
 * User-defined functions can now be defined for use in calculation expressions.
 * When branching by client type, multiple client types can now be specified per outgoing edge.
 * pdf and docx reports can now be user-defined customized.
+* At action stations, actions can now also be triggered time-controlled.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
 * There is now an additional lecturer's guide help document available.

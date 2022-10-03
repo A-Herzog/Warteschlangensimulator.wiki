@@ -9,6 +9,7 @@
 * At action stations, actions can now also be triggered time-controlled.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
+* Setup times at stations are now shown individually in the statistics.
 * There is now an additional lecturer's guide help document available.
 * New logic calculation commands
 * If a simulation run is stored in a text-based log file, it is now possible to configure that only a configurable number of last lines is to be saved.

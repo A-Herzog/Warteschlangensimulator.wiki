@@ -12,6 +12,7 @@
 * Setup times at stations are now shown individually in the statistics.
 * There is now an additional lecturer's guide help document available.
 * New logic calculation commands
+* New calculation command for rate-based random selection of one of several values.
 * If a simulation run is stored in a text-based log file, it is now possible to configure that only a configurable number of last lines is to be saved.
 * Option to move elements on the drawing surface with one axis locked.
 * More options for editing the entries are now available in the schedules editor.

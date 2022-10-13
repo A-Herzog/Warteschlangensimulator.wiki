@@ -19,6 +19,7 @@
 * In the parameter series list, individual models can now be specifically simulated.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * More icons are available for animating client types
+* Slightly reduced memory usage when handling models
 * [Fix] For closed queueing networks where all clients arrive at time 0, the number of clients in the system was not correctly recorded in the statistics.
 * [Fix] In the model properties dialog, simulation end times greater than 70 years were not saved correctly.
 * [Fix] If the icon or the color for a client type was changed within a submodel, this was not correctly transferred to the model.

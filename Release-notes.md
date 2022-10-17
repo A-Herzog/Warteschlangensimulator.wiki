@@ -3,6 +3,7 @@
 * New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
 * Optional timeout at seize stations
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
+* Distribution fitting can now decompose multimodal distributions.
 * User-defined functions can now be defined for use in calculation expressions.
 * When branching by client type, multiple client types can now be specified per outgoing edge.
 * pdf and docx reports can now be user-defined customized.

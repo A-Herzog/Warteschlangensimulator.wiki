@@ -4,6 +4,7 @@
 * Optional timeout at seize stations
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * Distribution fitting can now decompose multimodal distributions.
+* The displayed expressions in darwing surface diagrams can now be changed during an active animation (while it is paused).
 * User-defined functions can now be defined for use in calculation expressions.
 * When branching by client type, multiple client types can now be specified per outgoing edge.
 * pdf and docx reports can now be user-defined customized.

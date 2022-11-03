@@ -6,13 +6,15 @@ Warteschlangensimulator is a Java program. This means you will need a Java Runti
 
 Java is open-source. The source code basis for all Java distributions is the [OpenJDK project](https://openjdk.java.net/). Ready to use binary installation JDK packages for different operation systems can be obtained from different providers:
 
-* [AdoptOpenJDK project](https://adoptopenjdk.net/) (recommended)
+* [Adoptium](https://adoptium.net) (recommended)
+* [Microsoft OpenJDK](https://www.microsoft.com/openjdk) (recommended for Windows on ARM devices)
 * [Oracle](https://www.oracle.com/de/java/technologies/javase-downloads.html)
 * [GraalVM](https://www.graalvm.org/)
+* [OpenJ9](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/)
 
-While the Oracle version is subject to the an Oracle License Agreement. The other two Java distributions are full open-source. There are some different Java VMs: Hotspot (the default VM; offered by AdoptOPenJDK and Oracle), OpenJ9 (offered by AdoptOpenJDK) and GraalVM (by GraalVM). Warteschlangensimulator can be executed by all of this three VMs. So you can use the one you prefer.
+While the Oracle version is subject to the an Oracle License Agreement, the other Java distributions are full open-source. There are some different Java VMs: Hotspot (the default VM; offered by Adoptium, Microsoft and Oracle), OpenJ9 (offered by IBM) and GraalVM (by GraalVM). Warteschlangensimulator can be executed by all of these VMs. So you can use the one you prefer. (Hotspot is the fastest one.)
 
-Warteschlangensimulator needs a Java Environment in version 8 or higher. Version prior to 8 can hardly anywhere be found. But if you use and very, very old installation you should check to have version 8 (first released on March 2014) or higher.
+Warteschlangensimulator needs a Java Environment in version 8 or higher. Version prior to 8 can hardly anywhere be found. But if you use and very, very old installation you should check to have version 8 (first released on March 2014) or higher. Java can handle scaling on high DPI displays since version 11. So if you use a monitor with a user-interface scaling &gt;100%, a Java version 11 or higher is recommended. In general "version 8 or higher" does not mean "version 8 is recommended". You can use the most modern Java version with Warteschlangensimulator. Often newer Java version have a better support for newer CPUs etc. So if you are not admin on your system and you have to use Java 8 (from 2014), this is ok. But if you are just going to install a new Java version, you should prefer just the newest available version.
 
 ## Installing the Java environment
 

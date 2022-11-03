@@ -6,7 +6,15 @@ Yes, Warteschlangensimulator is a Java program. There is an exe file in the inst
 
 Having a Java installation on a computer is no risk. The only disadvantage is that Java will need about 300 MB of disk space. The previous security concern have been about the Java applets which allowed to execute code from foreign sites in a (sometimes not perfectly sealed) sandbox in the browser. Java applet are not anymore supported by modern Java distributions. Java is nothing more than any other library needed by some other local program.
 
-Java is completely open-source and can be downloaded for example from the [AdoptOpenJDK project](https://adoptopenjdk.net/).
+Java is completely open-source and can be downloaded for example from the [Adoptium](https://adoptium.net/).
+
+## Which Java version is the best for Warteschlangensimulator?
+
+Warteschlangensimulator needs as minimum a Java version 8. But all newer Java versions are also supported. If you use a high DPI display (e.g. you have set up a display scaling &gt;100%), you should at least use Java 11. Java version prior to 11 cannot handle display scaling and will display very small windows with very hard to read small fonts. Newer Java version in general have a better support for more modern hardware. So if you are free to install a Java version of your choice, you should install the newest version you can get.
+
+To be able to use all features of Warteschlangensimulator, you should prefer the **Java Development Kit** (JDK). In the smaller Java Runtime environment (JRE) some functions are missing which will limited the available features in Warteschlangensimulator.
+
+Java itself is open-source. The OpenJDK project offers this source. Different vendors are building binaries and adding installers etc. and offering them for download. A non-exhausive list of available Java download sources can be found on the page [[Installing|Installing]]. If you do not have any special preferences, using the version from [Adoptium](https://adoptium.net/) is just fine.
 
 ## How can I update my installation?
 

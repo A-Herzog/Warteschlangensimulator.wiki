@@ -15,6 +15,7 @@
 * Setup times at stations are now shown individually in the statistics.
 * There is now an additional lecturer's guide help document available.
 * New logic calculation commands
+* During an animation, queues at stations can now optionally be displayed without length limits.
 * New calculation command for rate-based random selection of one of several values.
 * If a simulation run is stored in a text-based log file, it is now possible to configure that only a configurable number of last lines is to be saved.
 * In the image selection dialog, images showing some letters can now be created directly.

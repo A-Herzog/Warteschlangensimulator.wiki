@@ -12,6 +12,7 @@
 * At action stations, actions can now also be triggered time-controlled.
 * At action stations, playing a sound can now also be defined as an action.
 * Spell checking for model descriptions, text elements etc.
+* New setup time assistant that simplifies setting multiple identical setup times in models with many client types
 * Setup times at stations are now shown individually in the statistics.
 * There is now an additional lecturer's guide help document available.
 * New logic calculation commands

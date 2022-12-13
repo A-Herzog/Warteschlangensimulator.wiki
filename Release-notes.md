@@ -23,6 +23,7 @@
 * Option to move elements on the drawing surface with one axis locked.
 * More options for editing the entries are now available in the schedules editor.
 * In the parameter series list, individual models can now be specifically simulated.
+* When deleting stations, the connection path in the model can now optionally be closed automatically.
 * When zooming using the mouse wheel, the model position under the mouse pointer is now kept.
 * More icons are available for animating client types
 * The set of supported html entities and LaTeX symbols in text elements has been extended.

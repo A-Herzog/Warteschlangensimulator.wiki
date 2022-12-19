@@ -1,6 +1,6 @@
-## Plans for version 5.3.0 (December 2022)
+## Version 5.3.0 (2022-12-19)
 
-* New station types: Duplicate and Teleport station, Decide and Teleport station Delay (script) station and Alarm station
+* New station types: Duplicate and Teleport station, Decide and Teleport station, Delay (script) station and Alarm station
 * Optional timeout at seize stations
 * Arrivals can now also be defined at sources via interval-dependent inter-arrival times or read from a list of values.
 * Distribution fitting can now decompose multimodal distributions.

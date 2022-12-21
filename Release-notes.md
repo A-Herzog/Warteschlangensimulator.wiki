@@ -1,3 +1,7 @@
+## Plans for version 5.4.0 (spring 2023)
+
+* When branching clients at a decide station by random values, arithmetic expressions can now also be used to define the rates for the different directions.
+
 ## Version 5.3.0 (2022-12-19)
 
 * New station types: Duplicate and Teleport station, Decide and Teleport station, Delay (script) station and Alarm station

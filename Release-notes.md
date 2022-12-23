@@ -1,6 +1,7 @@
 ## Plans for version 5.4.0 (spring 2023)
 
 * When branching clients at a decide station by random values, arithmetic expressions can now also be used to define the rates for the different directions.
+* When branching according to the smallest number of clients or according to the shortest queue length, the behavior in case of a tie between several stations can now be explicitly defined.
 
 ## Version 5.3.0 (2022-12-19)
 

@@ -2,6 +2,7 @@
 
 * New station type: Pause animation
 * When branching clients at a decide station by random values, arithmetic expressions can now also be used to define the rates for the different directions.
+* At match stations an additional condition for starting the match process can be defined now.
 * When branching according to the smallest number of clients or according to the shortest queue length, the behavior in case of a tie between several stations can now be explicitly defined.
 * During an animation, all set up breakpoints can now be listed and edited in one central dialog.
 * [Fix] When branching clients by shortest queue or by least number of clients at the next station, random selection did not work correctly when there was a tie for more than two stations.

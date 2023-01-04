@@ -9,6 +9,7 @@
 * The partial sources at a multiple source can now optionally be activated in turn instead of simultaneously.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
+* Files used at table sources and input stations can now optionally be read from bottom to top.
 * [Fix] When branching clients by shortest queue or by least number of clients at the next station, random selection did not work correctly when there was a tie for more than two stations.
 * [Fix] The alarm station did not work correctly until now.
 

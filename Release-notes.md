@@ -7,6 +7,7 @@
 * When branching according to the smallest number of clients or according to the shortest queue length, the behavior in case of a tie between several stations can now be explicitly defined.
 * During an animation, all set up breakpoints can now be listed and edited in one central dialog.
 * The partial sources at a multiple source can now optionally be activated in turn instead of simultaneously.
+* Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
 * Files used at table sources and input stations can now optionally be read from bottom to top.

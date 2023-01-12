@@ -8,7 +8,7 @@
 * During an animation, all set up breakpoints can now be listed and edited in one central dialog.
 * The partial sources at a multiple source can now optionally be activated in turn instead of simultaneously.
 * Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
-* At set stations and costs stations an optional condition, which has to be fulfilled for the station action to take place, can be defined.
+* At set stations, costs stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
 * Files used at table sources and input stations can now optionally be read from bottom to top.

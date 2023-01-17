@@ -15,6 +15,7 @@
 * Files used at table sources and input stations can now optionally be read from bottom to top.
 * [Fix] When branching clients by shortest queue or by least number of clients at the next station, random selection did not work correctly when there was a tie for more than two stations.
 * [Fix] The alarm station did not work correctly until now.
+* [Fix] The calculation commands for querying the station-specific histogram data for time values during a running animation did not work correctly.
 
 ## Version 5.3.0 (2022-12-19)
 

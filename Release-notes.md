@@ -7,7 +7,8 @@
 * When creating a batch, it is now possible to set whether and, if so, in which way the data of the incoming clients should be transferred to the batch object.
 * When branching according to the smallest number of clients or according to the shortest queue length, the behavior in case of a tie between several stations can now be explicitly defined.
 * During an animation, all set up breakpoints can now be listed and edited in one central dialog.
-* The partial sources at a multiple source can now optionally be activated in turn instead of simultaneously.
+* The partial sources at a multi source can now optionally be activated in turn instead of simultaneously.
+* At a multi source, the total number of client arrivals to be generated can now optionally be limited.
 * Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
 * At set stations, costs stations, client type stations, text assignment stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.
 * In the queueing calculator, for the Allen-Cunneen approximation formula the Krämer, Langenbach-Belz and the Hanschke correction terms can now optionally be used.

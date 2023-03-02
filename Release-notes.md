@@ -8,6 +8,7 @@
 * When branching according to the smallest number of clients or according to the shortest queue length, the behavior in case of a tie between several stations can now be explicitly defined.
 * During an animation, all set up breakpoints can now be listed and edited in one central dialog.
 * The partial sources at a multi source can now optionally be activated in turn instead of simultaneously.
+* At output stations, the defined outputs can now be temporarily deactivated as a whole without having to delete the individual output rules.
 * At a multi source, the total number of client arrivals to be generated can now optionally be limited.
 * Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
 * At set stations, costs stations, client type stations, text assignment stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.

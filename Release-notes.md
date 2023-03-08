@@ -1,4 +1,4 @@
-## Plans for version 5.4.0 (spring 2023)
+## Plans for version 5.4.0 (May2023)
 
 * New station type: Pause animation
 * When branching clients at a decide station by random values, arithmetic expressions can now also be used to define the rates for the different directions.
@@ -14,6 +14,7 @@
 * At set stations, costs stations, client type stations, text assignment stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.
 * In the queueing calculator, for the Allen-Cunneen approximation formula the Krämer, Langenbach-Belz and the Hanschke correction terms can now optionally be used.
 * At statistics stations, it is now possible to set that the user-defined values are additionally recorded individually per client type.
+* You can now search in statistics tables.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
 * Files used at table sources and input stations can now optionally be read from bottom to top.

@@ -16,6 +16,7 @@
 * At statistics stations, it is now possible to set that the user-defined values are additionally recorded individually per client type.
 * You can now search in statistics tables.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.
+* In statistics texts it is now possible to navigate via a tree structure.
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
 * Files used at table sources and input stations can now optionally be read from bottom to top.
 * [Fix] When branching clients by shortest queue or by least number of clients at the next station, random selection did not work correctly when there was a tie for more than two stations.

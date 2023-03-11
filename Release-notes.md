@@ -10,6 +10,7 @@
 * The partial sources at a multi source can now optionally be activated in turn instead of simultaneously.
 * At output stations, the defined outputs can now be temporarily deactivated as a whole without having to delete the individual output rules.
 * At a multi source, the total number of client arrivals to be generated can now optionally be limited.
+* Optional the values of the text-based customer data keys can now be recorded in the statistics.
 * Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
 * At set stations, costs stations, client type stations, text assignment stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.
 * In the queueing calculator, for the Allen-Cunneen approximation formula the Krämer, Langenbach-Belz and the Hanschke correction terms can now optionally be used.

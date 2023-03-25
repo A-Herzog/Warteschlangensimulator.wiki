@@ -21,6 +21,7 @@
 * The values of client data fields are now also recorded differentiated by client types in the statistics.
 * Files used at table sources and input stations can now optionally be read from bottom to top.
 * [Fix] When branching clients by shortest queue or by least number of clients at the next station, random selection did not work correctly when there was a tie for more than two stations.
+* [Fix] At delay (script) stations there was no check if the value returned by the user-defined script was greater than or equal to zero.
 * [Fix] The alarm station did not work correctly until now.
 * [Fix] The calculation commands for querying the station-specific histogram data for time values during a running animation did not work correctly.
 

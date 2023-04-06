@@ -24,6 +24,7 @@
 * [Fix] At delay (script) stations there was no check if the value returned by the user-defined script was greater than or equal to zero.
 * [Fix] The alarm station did not work correctly until now.
 * [Fix] The calculation commands for querying the station-specific histogram data for time values during a running animation did not work correctly.
+* [Fix] In the settings dialog for checkbox elements, the value for the unselected state was not saved correctly.
 
 ## Version 5.3.0 (2022-12-19)
 

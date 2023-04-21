@@ -14,6 +14,7 @@
 * Additional conditions that have to be fulfilled for a sound output can now be defined at alarm stations.
 * At set stations, costs stations, client type stations, text assignment stations and client icons station an optional condition, which has to be fulfilled for the station action to take place, can be defined.
 * In the queueing calculator, for the Allen-Cunneen approximation formula the Krämer, Langenbach-Belz and the Hanschke correction terms can now optionally be used.
+* Models created in the Webapp "Mini Warteschlangenrechner" can now be imported.
 * At statistics stations, it is now possible to set that the user-defined values are additionally recorded individually per client type.
 * You can now search in statistics tables.
 * Superscripts, subscripts, fractions and binomial coefficients can now be used according to LaTeX formatting in text elements.

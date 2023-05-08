@@ -1,4 +1,4 @@
-## Plans for version 5.4.0 (2023-05-08)
+## Version 5.4.0 (2023-05-08)
 
 * New station type: Pause animation
 * When branching clients at a decide station by random values, arithmetic expressions can now also be used to define the rates for the different directions.

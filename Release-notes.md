@@ -1,6 +1,11 @@
 ## Plans for version 5.5.0 (autumn/winter 2023)
 
+* (no plans yet)
+
+## Version 5.4.1 (within the next days)
+
 * New supported distribution: Student t-distribution
+* [Fix] On systems with many CPU cores at multi core mode simulation initializing of models using script code at stations could fail.
 * [Fix] Generating reports about probability distributions in the calculator dialog could fail for some distribution types.
 
 ## Version 5.4.0 (2023-05-08)

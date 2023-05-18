@@ -2,7 +2,7 @@
 
 * (no plans yet)
 
-## Version 5.4.1 (within the next days)
+## Version 5.4.1 (2023-05-18)
 
 * New supported distribution: Student t-distribution
 * [Fix] On systems with many CPU cores at multi core mode simulation initializing of models using script code at stations could fail.

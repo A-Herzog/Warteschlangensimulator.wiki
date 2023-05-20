@@ -1,6 +1,6 @@
 ## Plans for version 5.5.0 (autumn/winter 2023)
 
-* (no plans yet)
+* At decide stations and at teleport and decide stations, a multiple can now optionally be set per output direction in "sequence" mode.
 
 ## Version 5.4.1 (2023-05-18)
 

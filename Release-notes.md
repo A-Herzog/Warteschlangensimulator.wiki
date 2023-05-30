@@ -1,6 +1,7 @@
 ## Plans for version 5.5.0 (autumn/winter 2023)
 
 * At decide stations and at teleport and decide stations, a multiple can now optionally be set per output direction in "sequence" mode.
+* The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.
 
 ## Version 5.4.1 (2023-05-18)
 

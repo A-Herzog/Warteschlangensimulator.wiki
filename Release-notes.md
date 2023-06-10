@@ -4,6 +4,7 @@
 * Statistics tables can now be sorted by columns or filtered by values.
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.
 * [Fix] The remove buttons for individual targets in the edit dialog for multiple teleport stations did not work correctly in some cases.
+* [Fix] Undo/redo did not work in many text fields.
 
 ## Version 5.4.1 (2023-05-18)
 

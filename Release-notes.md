@@ -1,5 +1,6 @@
 ## Plans for version 5.5.0 (autumn/winter 2023)
 
+* At counter, differential counter, batch counter and throughput stations, additional conditions for counting can now be defined.
 * At decide stations and at teleport and decide stations, a multiple can now optionally be set per output direction in "sequence" mode.
 * Statistics tables can now be sorted by columns or filtered by values.
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.

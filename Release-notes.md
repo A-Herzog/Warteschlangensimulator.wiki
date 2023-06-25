@@ -1,5 +1,6 @@
 ## Plans for version 5.5.0 (autumn/winter 2023)
 
+* New station type: Link
 * At counter, differential counter, batch counter and throughput stations, additional conditions for counting can now be defined.
 * At decide stations and at teleport and decide stations, a multiple can now optionally be set per output direction in "sequence" mode.
 * Statistics tables can now be sorted by columns or filtered by values.

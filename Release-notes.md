@@ -1,4 +1,4 @@
-## Plans for version 5.5.0 (autumn/winter 2023)
+## Plans for version 5.5.0 (autumn 2023)
 
 * New station type: Link
 * At counter, differential counter, batch counter and throughput stations, additional conditions for counting can now be defined.
@@ -6,6 +6,7 @@
 * Statistics tables can now be sorted by columns or filtered by values.
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.
 * Value tables can now be created on the distribution tab of the calculator dialog.
+* Two new models have been added to the sample models list.
 * [Fix] The remove buttons for individual targets in the edit dialog for multiple teleport stations did not work correctly in some cases.
 * [Fix] Undo/redo did not work in many text fields.
 

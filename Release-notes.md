@@ -2,7 +2,7 @@
 
 * New station type: Link
 * At counter, differential counter, batch counter and throughput stations, additional conditions for counting can now be defined.
-* At decide stations, at teleport and decide stations and at duplicate and teleport stations, a multiple can now optionally be set per output direction in "sequence" mode.
+* At decide stations in "sequence" mode, at teleport and decide stations in "sequence" mode and at duplicate and teleport stations, a multiple can now optionally be set per output direction.
 * If waiting time tolerances and setup times are used in combination at a process station, it is now possible to configure whether clients can also cancel waiting within the setup time.
 * Statistics tables can now be sorted by columns or filtered by values.
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.

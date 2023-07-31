@@ -9,6 +9,7 @@
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.
 * Value tables can now be created on the distribution tab of the calculator dialog.
 * Two new models have been added to the sample models list.
+* [Fix] The recording of the frequency distribution for continuous-time characteristics could give wrongly scaled results if only one value different from 0 occurred and the simulation was performed over several CPU cores.
 * [Fix] The remove buttons for individual targets in the edit dialog for multiple teleport stations did not work correctly in some cases.
 * [Fix] Undo/redo did not work in many text fields.
 

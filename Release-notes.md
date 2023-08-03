@@ -7,6 +7,7 @@
 * If waiting time tolerances and setup times are used in combination at a process station, it is now possible to configure whether clients can also cancel waiting within the setup time.
 * Statistics tables can now be sorted by columns or filtered by values.
 * Operator groups can now be added to stations directly from the model properties dialog.
+* If several operator group alternatives are defined at a process station, one can now set whether the alternatives are to be checked for availability in the specified order or in random order.
 * The queue calculator dialog can now also calculate values according to the Pollaczek–Khinchine formula.
 * Value tables can now be created on the distribution tab of the calculator dialog.
 * Two new models have been added to the sample models list.

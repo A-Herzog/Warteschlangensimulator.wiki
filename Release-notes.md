@@ -1,4 +1,4 @@
-## Plans for version 5.5.0 (autumn 2023; planned: 2023-09-25)
+## Version 5.5.0 (2023-09-25)
 
 * New station type: Link
 * At counter, differential counter, batch counter and throughput stations, additional conditions for counting can now be defined.

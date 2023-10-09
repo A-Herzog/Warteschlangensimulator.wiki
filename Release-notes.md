@@ -1,3 +1,9 @@
+## Plans for version 5.6.0 (spring 2024)
+
+* More layout options for drawing surface diagrams
+* The size of the arrowhead for connecting edges can now be configured.
+* Small extensions to the model generator
+
 ## Version 5.5.0 (2023-09-25)
 
 * New station type: Link

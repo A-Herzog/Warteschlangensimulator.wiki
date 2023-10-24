@@ -2,7 +2,8 @@
 
 * More layout options for drawing surface diagrams
 * The size of the arrowhead for connecting edges can now be configured.
-* Small extensions to the model generator
+* Extensions to the model generator
+* A new model has been added to the sample models list.
 * [Fix] The generated code when exporting models containing link elements as html files contained errors.
 
 ## Version 5.5.0 (2023-09-25)

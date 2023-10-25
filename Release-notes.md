@@ -3,6 +3,7 @@
 * More layout options for drawing surface diagrams
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
+* Tables of value can now be exported directly from the distribution viewer.
 * A new model has been added to the sample models list.
 * [Fix] The generated code when exporting models containing link elements as html files contained errors.
 

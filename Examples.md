@@ -9,263 +9,299 @@ Additionally there is a model generator (also available from the file menu; just
 
 ## List of all example models available in Warteschlangensimulator
 
-### Erlang C comparison model
-![Erlang C comparison model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ErlangC1.png)
+## Erlang C comparison model
+![Erlang C comparison model](Images/ExampleModel_ErlangC1.png)
 
 
 ***
 
-### Call center model
-![Call center model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Callcenter.png)
+## Call center model
+![Call center model](Images/ExampleModel_Callcenter.png)
 
 
 ***
 
-### Restaurant as queueing system
-![Restaurant as queueing system](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Restaurant.png)
+## Restaurant as queueing system
+![Restaurant as queueing system](Images/ExampleModel_Restaurant.png)
 
 
 ***
 
-### Construction site traffic lights
-![Construction site traffic lights](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Baustellenampel.png)
+## Construction site traffic lights
+![Construction site traffic lights](Images/ExampleModel_Baustellenampel.png)
 
 
 ***
 
-### Patient treatment at the doctor's office
-![Patient treatment at the doctor's office](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_EmergencyDepartment.png)
+## Patient treatment at the doctor's office
+![Patient treatment at the doctor's office](Images/ExampleModel_EmergencyDepartment.png)
 
 
 ***
 
-### Multi-stage production
-![Multi-stage production](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MultiStageProduction.png)
+## Multi-stage production
+![Multi-stage production](Images/ExampleModel_MultiStageProduction.png)
 
 
 ***
 
-### Client types with different priorities
-![Client types with different priorities](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Kundentypen.png)
+## Client types with different priorities
+![Client types with different priorities](Images/ExampleModel_Kundentypen.png)
 
 
 ***
 
-### Queue with impatient clients and retry
-![Queue with impatient clients and retry](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Warteabbrecher.png)
+## Queue with impatient clients and retry
+![Queue with impatient clients and retry](Images/ExampleModel_Warteabbrecher.png)
 
 
 ***
 
-### Resource shared between multiple stations
-![Resource shared between multiple stations](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SharedResources.png)
+## Resource shared between multiple stations
+![Resource shared between multiple stations](Images/ExampleModel_SharedResources.png)
 
 
 ***
 
-### Limited number of clients at a station
-![Limited number of clients at a station](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Variable.png)
+## Limited number of clients at a station
+![Limited number of clients at a station](Images/ExampleModel_Variable.png)
 
 
 ***
 
-### Operators as simulation objects
-![Operators as simulation objects](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BedienerAlsSimulationsobjekte.png)
+## Operators as simulation objects
+![Operators as simulation objects](Images/ExampleModel_BedienerAlsSimulationsobjekte.png)
 
 
 ***
 
-### Transport of components between multiple factories
-![Transport of components between multiple factories](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Transport.png)
+## Transport of components between multiple factories
+![Transport of components between multiple factories](Images/ExampleModel_Transport.png)
 
 
 ***
 
-### Transport of components using transporters
-![Transport of components using transporters](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Transporter.png)
+## Transport of components using transporters
+![Transport of components using transporters](Images/ExampleModel_Transporter.png)
 
 
 ***
 
-### Combining orders and warehouse items
-![Combining orders and warehouse items](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MultiSignalBarrier.png)
+## Combining orders and warehouse items
+![Combining orders and warehouse items](Images/ExampleModel_MultiSignalBarrier.png)
 
 
 ***
 
-### Temporary batches
-![Temporary batches](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Batch.png)
+## Temporary batches
+![Temporary batches](Images/ExampleModel_Batch.png)
 
 
 ***
 
-### Model with break times for the operator
-![Model with break times for the operator](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Failure.png)
+## Model with break times for the operator
+![Model with break times for the operator](Images/ExampleModel_Failure.png)
 
 
 ***
 
-### Machine with set up times
-![Machine with set up times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SetUpTimes.png)
+## Machine with set up times
+![Machine with set up times](Images/ExampleModel_SetUpTimes.png)
 
 
 ***
 
-### Effects of rework on the residence times
-![Effects of rework on the residence times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Rework.png)
+## Effects of rework on the residence times
+![Effects of rework on the residence times](Images/ExampleModel_Rework.png)
 
 
 ***
 
-### Releasing clients based on Javascript
-![Releasing clients based on Javascript](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_HoldJS.png)
+## Releasing clients based on Javascript
+![Releasing clients based on Javascript](Images/ExampleModel_HoldJS.png)
 
 
 ***
 
-### Restricted buffer between the stations
-![Restricted buffer between the stations](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_RestriktierterPuffer.png)
+## Restricted buffer between the stations
+![Restricted buffer between the stations](Images/ExampleModel_RestriktierterPuffer.png)
 
 
 ***
 
-### Continuous time values
-![Continuous time values](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Analog.png)
+## Continuous time values
+![Continuous time values](Images/ExampleModel_Analog.png)
 
 
 ***
 
-### Queues with jockeying
-![Queues with jockeying](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Jockeying.png)
+## Queues with jockeying
+![Queues with jockeying](Images/ExampleModel_Jockeying.png)
 
 
 ***
 
-### Effect of the queueing discipline
-![Effect of the queueing discipline](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_QueueingDiscipline.png)
+## Effect of the queueing discipline
+![Effect of the queueing discipline](Images/ExampleModel_QueueingDiscipline.png)
 
 
 ***
 
-### Shiftplans
-![Shiftplans](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Shiftplan.png)
+## Shiftplans
+![Shiftplans](Images/ExampleModel_Shiftplan.png)
 
 
 ***
 
-### Batch arrivals and batch service
-![Batch arrivals and batch service](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ArrivalAndServiceBatch.png)
+## Batch arrivals and batch service
+![Batch arrivals and batch service](Images/ExampleModel_ArrivalAndServiceBatch.png)
 
 
 ***
 
-### Effect of the batch size of the transports on the system performance
-![Effect of the batch size of the transports on the system performance](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BatchTransport.png)
+## Effect of the batch size of the transports on the system performance
+![Effect of the batch size of the transports on the system performance](Images/ExampleModel_BatchTransport.png)
 
 
 ***
 
-### Interval-dependent inter-arrival times
-![Interval-dependent inter-arrival times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_IntervalInterArrivalTimes.png)
+## Interval-dependent inter-arrival times
+![Interval-dependent inter-arrival times](Images/ExampleModel_IntervalInterArrivalTimes.png)
 
 
 ***
 
-### Queueing system design
-![Queueing system design](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Vergleiche2.png)
+## Closed queueing network
+![Closed queueing network](Images/ExampleModel_ClosedQueueingNetwork.png)
 
 
 ***
 
-### Queueing system design with control
-![Queueing system design with control](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Vergleiche3.png)
+## Time-controlled service
+![Time-controlled service](Images/ExampleModel_WorkerWakeUp.png)
 
 
 ***
 
-### Push and pull production
-![Push and pull production](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPull.png)
+## Queueing system design
+![Queueing system design](Images/ExampleModel_Vergleiche2.png)
 
 
 ***
 
-### Push and pull production with multiple segments
-![Push and pull production with multiple segments](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPullMulti.png)
+## Queueing system design with control
+![Queueing system design with control](Images/ExampleModel_Vergleiche3.png)
 
 
 ***
 
-### Queue length depending process times
-![Queue length depending process times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PushPullThroughput.png)
+## Push and pull production
+![Push and pull production](Images/ExampleModel_PushPull.png)
 
 
 ***
 
-### Workload depending number of operators
-![Workload depending number of operators](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ChangeResourceCountCompare.png)
+## Push and pull production with multiple segments
+![Push and pull production with multiple segments](Images/ExampleModel_PushPullMulti.png)
 
 
 ***
 
-### Homogenization of the number of clients
-![Homogenization of the number of clients](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_DelayJS.png)
+## Queue length depending process times
+![Queue length depending process times](Images/ExampleModel_PushPullThroughput.png)
 
 
 ***
 
-### Serial versus parallel processing
-![Serial versus parallel processing](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ParallelSerial.png)
+## Workload depending number of operators
+![Workload depending number of operators](Images/ExampleModel_ChangeResourceCountCompare.png)
 
 
 ***
 
-### Combined FIFO LIFO production
-![Combined FIFO LIFO production](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_FIFO-LIFO-Switch.png)
+## Homogenization of the number of clients
+![Homogenization of the number of clients](Images/ExampleModel_DelayJS.png)
 
 
 ***
 
-### Strategies for avoiding setup times
-![Strategies for avoiding setup times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SetUpTimeReduction.png)
+## Serial versus parallel processing
+![Serial versus parallel processing](Images/ExampleModel_ParallelSerial.png)
 
 
 ***
 
-### Law of large numbers
-![Law of large numbers](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_GesetzDerGroßenZahlen.png)
+## Combined FIFO LIFO production
+![Combined FIFO LIFO production](Images/ExampleModel_FIFO-LIFO-Switch.png)
 
 
 ***
 
-### Galton box
-![Galton box](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Galton.png)
+## Strategies for avoiding setup times
+![Strategies for avoiding setup times](Images/ExampleModel_SetUpTimeReduction.png)
 
 
 ***
 
-### Effects of the variation of the service times
-![Effects of the variation of the service times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_CoefficientOfVariation.png)
+## Lead times versus throughput
+![Lead times versus throughput](Images/ExampleModel_DurchlaufzeitenVersusDurchsatz.png)
 
 
 ***
 
-### Poisson arrivals see time averages
-![Poisson arrivals see time averages](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_PASTA.png)
+## Economy of scale
+![Economy of scale](Images/ExampleModel_EconomyOfScale.png)
 
 
 ***
 
-### Central limit theorem
-![Central limit theorem](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_ZentralerGrenzwertsatz.png)
+## Use of central warehouses close to the factory
+![Use of central warehouses close to the factory](Images/ExampleModel_LocalVersusGlobalWarehouse.png)
 
 
 ***
 
-### Hitchhiker's Paradoxon
-![Hitchhiker's Paradoxon](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BusStoppParadoxon.png)
+## Splitting and joining of (partial) products
+![Splitting and joining of (partial) products](Images/ExampleModel_SplitAndJoin.png)
 
 
 ***
 
-### Histograms of different probability distributions
-![Histograms of different probability distributions](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_RandomNumberGenerators.png)
+## Law of large numbers
+![Law of large numbers](Images/ExampleModel_GesetzDerGroßenZahlen.png)
+
+
+***
+
+## Galton box
+![Galton box](Images/ExampleModel_Galton.png)
+
+
+***
+
+## Effects of the variation of the service times
+![Effects of the variation of the service times](Images/ExampleModel_CoefficientOfVariation.png)
+
+
+***
+
+## Poisson arrivals see time averages
+![Poisson arrivals see time averages](Images/ExampleModel_PASTA.png)
+
+
+***
+
+## Central limit theorem
+![Central limit theorem](Images/ExampleModel_ZentralerGrenzwertsatz.png)
+
+
+***
+
+## Hitchhiker's Paradoxon
+![Hitchhiker's Paradoxon](Images/ExampleModel_BusStoppParadoxon.png)
+
+
+***
+
+## Histograms of different probability distributions
+![Histograms of different probability distributions](Images/ExampleModel_RandomNumberGenerators.png)

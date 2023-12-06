@@ -8,6 +8,7 @@
 * Three new models have been added to the sample models list.
 * [Fix] If two clients arrived at a "Hold (script)" station at the same time and it was set that the script should only be processed on a client arrival, the script execution was only triggered once.
 * [Fix] Contrary to the description in the documentation, the JavaScript scripting command Simulation.time() returned a millisecond value instead of a second value.
+* [Fix] Positive client numbers were incorrectly reported in the statistics for type assignment stations.
 * [Fix] The generated code when exporting models containing link elements as html files contained errors.
 
 ## Version 5.5.0 (2023-09-25)

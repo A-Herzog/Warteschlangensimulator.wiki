@@ -4,7 +4,7 @@
 * More layout options for drawing surface diagrams
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
-* Tables of value can now be exported directly from the distribution viewer.
+* Tables of value and random numbers can now be exported directly from the distribution viewer.
 * Three new models have been added to the sample models list.
 * [Fix] If two clients arrived at a "Hold (script)" station at the same time and it was set that the script should only be processed on a client arrival, the script execution was only triggered once.
 * [Fix] Contrary to the description in the documentation, the JavaScript scripting command Simulation.time() returned a millisecond value instead of a second value.

@@ -2,6 +2,7 @@
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
 * More layout options for drawing surface diagrams
+* The internal time resolution in the simulation system can now be configured.
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
 * Tables of value and random numbers can now be exported directly from the distribution viewer.

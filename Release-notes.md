@@ -3,6 +3,7 @@
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
 * More layout options for drawing surface diagrams
 * The internal time resolution in the simulation system can now be configured.
+* The maximum size of the values to be recorded in status histograms can now be configured.
 * At condition stations, one can now set what the delay time should be recorded as in the statistics.
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator

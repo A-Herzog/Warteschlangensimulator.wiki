@@ -1,6 +1,7 @@
 ## Plans for version 5.6.0 (spring 2024)
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
+* New supported distribution: Half normal distribution
 * More layout options for drawing surface diagrams
 * The internal time resolution in the simulation system can now be configured.
 * The maximum size of the values to be recorded in status histograms can now be configured.

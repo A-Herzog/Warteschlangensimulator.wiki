@@ -6,6 +6,7 @@
 * The internal time resolution in the simulation system can now be configured.
 * The maximum size of the values to be recorded in status histograms can now be configured.
 * At condition stations, one can now set what the delay time should be recorded as in the statistics.
+* Templates for the calculation expressions are now offered for direct selection in the dialog for configuring drawing surface diagrams.
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
 * Tables of value and random numbers can now be exported directly from the distribution viewer.

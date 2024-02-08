@@ -11,6 +11,7 @@
 * Extensions to the model generator
 * Tables of value and random numbers can now be exported directly from the distribution viewer.
 * Four new models have been added to the sample models list.
+* When outputting simulation data on the drawing surface, optional texts can now be configured before and after the data output.
 * [Fix] If two clients arrived at a "Hold (script)" station at the same time and it was set that the script should only be processed on a client arrival, the script execution was only triggered once.
 * [Fix] Contrary to the description in the documentation, the JavaScript scripting command Simulation.time() returned a millisecond value instead of a second value.
 * [Fix] The settings for the time intervals were not loaded correctly at action stations.

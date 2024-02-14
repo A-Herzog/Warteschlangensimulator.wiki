@@ -2,6 +2,7 @@
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
 * New supported distributions: Half normal distribution and trapezoid distribution
+* The FlatLaF theme is now used as the default setting for new installations.
 * More layout options for drawing surface diagrams
 * The internal time resolution in the simulation system can now be configured.
 * The maximum size of the values to be recorded in status histograms can now be configured.

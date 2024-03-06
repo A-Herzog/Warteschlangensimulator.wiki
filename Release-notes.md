@@ -9,6 +9,7 @@
 * At condition stations, one can now set what the delay time should be recorded as in the statistics.
 * At barrier station, one can now set whether one or all of the configured signals have to be triggered in order to release a waiting client.
 * Templates for the calculation expressions are now offered for direct selection in the dialog for configuring drawing surface diagrams.
+* In the statistic viewer the frequency distributions of the busy operators and transporters can now be displayed.
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
 * Tables of value and random numbers can now be exported directly from the distribution viewer.

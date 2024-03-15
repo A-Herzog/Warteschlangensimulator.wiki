@@ -13,7 +13,7 @@
 * The size of the arrowhead for connecting edges can now be configured.
 * Extensions to the model generator
 * Tables of value and random numbers can now be exported directly from the distribution viewer.
-* Five new models have been added to the sample models list.
+* Five new models have been added to the exsample models list.
 * When outputting simulation data on the drawing surface, optional texts can now be configured before and after the data output.
 * More layout options for the statistic dashboard tiles
 * The Alternative() command now is already available when calculating the service times.

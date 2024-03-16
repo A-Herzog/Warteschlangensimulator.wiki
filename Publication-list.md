@@ -1,0 +1,6 @@
+On this page publications about Warteschlangensimulator or refering to Warteschlangensimulator are list:
+
+* A. Herzog: [A Discrete Process Modelling Study of ARGESIM Benchmark ’C2 – Flexible Assembly System’ with Warteschlangensimulator](https://www.sne-journal.org/fileadmin/user_upload_sne/SNE_Issues_OA/SNE_34_1/articles/sne.34.1.10673.bn02.OA.pdf). In: Simulation Notes Europe 34(1), 2024, 23-28.
+* A. Herzog: [A Discrete Process Modelling Study of ARGESIM Comparison ’C22 – Non-standard Queuing Policies’ with Warteschlangensimulator](https://www.sne-journal.org/fileadmin/user_upload_sne/SNE_Issues_OA/SNE_34_1/articles/sne.34.1.10674.bn22.OA.pdf). In: Simulation Notes Europe 34(1), 2024, 29-34.
+* A. Herzog, J. Necil, M. Pollet, H. Busch. [Methoden und Konzepte des Digitalen Logistikzwillings der AG der Dillinger Hüttenwerke (Dillinger)](http://www.asim-fachtagung-spl.de/asim2021/papers/Proof_188.pdf). In: Simulation in Produktion und Logistik 2021. Cuvillier Verlag, 2021, 157-166.
+* A. Herzog: [Simulation mit dem Warteschlangensimulator, Mathematische Modellierung und Simulation von Produktions- und Logistikprozessen](https://www.springer.com/gp/book/9783658346676), Springer, 2021.

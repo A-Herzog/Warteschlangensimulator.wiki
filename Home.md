@@ -26,6 +26,7 @@ An **overview of the features** including some **screenshots** can be found on t
 * [[Videos introducing Warteschlangensimulator|Videos]]
 * [[Frequently asked questions (FAQs)|FAQs]]
 * [[Troubleshooting|Troubleshooting]]
+* [[Publication list|Publication list]]
 * [[License of Warteschlangensimulator|License]]
 * [[Release notes|Release notes]]
 * [[Supported platforms|Supported platforms]]

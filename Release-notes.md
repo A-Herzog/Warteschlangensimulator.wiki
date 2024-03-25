@@ -1,4 +1,4 @@
-## Plans for version 5.6.0 (spring 2024)
+## Version 5.6.0 (2024-03-25)
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
 * New supported distributions: Half normal distribution and trapezoid distribution

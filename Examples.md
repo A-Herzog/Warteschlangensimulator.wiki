@@ -241,6 +241,21 @@ If the clients arrive at the process station directly after their arrival at the
 
 ***
 
+## Waiting time tolerances of successful clients and waiting time cancelers
+![Waiting time tolerances of successful clients and waiting time cancelers](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_WaitingTimeTolerancesDistribution.png)
+
+Waiting cancelation occur particularly in customer service systems. When setting up a simulation model, the average waiting time tolerance of clients has to be mapped in the model. However, only the waiting time tolerance of the clients who cancel waiting can be measured directly - namely their cancelation time. In contrast, only a lower estimate of the waiting time tolerance of the successful clients is known (namely their actual waiting time). The example shows that neither time duration provides a valid estimate of the actual average waiting time tolerance across all clients. This is particularly due to the fact that those who cancel waiting tend to have a short waiting time tolerance and are therefore are not representative for the population as a whole.
+
+
+***
+
+## Combined open and closed queueing system
+![Combined open and closed queueing system](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BatchMultiClientType.png)
+
+null
+
+***
+
 ## Queueing system design
 ![Queueing system design](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Vergleiche2.png)
 
@@ -361,6 +376,14 @@ In this model, there are two client types (A and B) waiting in a common queue. T
 
 ***
 
+## Service order depending on service time
+![Service order depending on service time](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SJF-LJF.png)
+
+In the default case, the service time at a process station is determined after the client has been removed from the queue. In this case, prioritization by service time is not possible. However, if the service time is already known before the client reaches the queue, it is possible to prioritize according to the shortest or longest service time.
+
+
+***
+
 ## Law of large numbers
 ![Law of large numbers](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_GesetzDerGroßenZahlen.png)
 
@@ -413,3 +436,4 @@ The bus-stop paradox is a well-known phenomenon from queuing theory. If passenge
 ![Histograms of different probability distributions](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_RandomNumberGenerators.png)
 
 In this model, random numbers are generated via several delay stations according to the uniform distribution, the triangular distribution, the log-normal distribution, the exponential distribution, the gamma distribution and the Weibull distribution. The histograms of the random numbers generated are displayed.
+

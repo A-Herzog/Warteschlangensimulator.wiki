@@ -1,3 +1,10 @@
+## Plans for version 5.7.0 (autumn 2024)
+
+* At hold stations an optional maximum holding time can be defined now.
+* Extensions to the model generator
+* The video recording of animations can now optionally be started with a delay.
+* Three new models have been added to the example models list.
+
 ## Version 5.6.0 (2024-03-25)
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.

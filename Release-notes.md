@@ -2,6 +2,7 @@
 
 * At hold stations an optional maximum holding time can be defined now.
 * Extensions to the model generator
+* Option to export tables as Typst files
 * The video recording of animations can now optionally be started with a delay.
 * Three new models have been added to the example models list.
 

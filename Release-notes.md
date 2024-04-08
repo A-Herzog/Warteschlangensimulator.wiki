@@ -1,6 +1,7 @@
 ## Plans for version 5.7.0 (autumn 2024)
 
 * At hold stations an optional maximum holding time can be defined now.
+* At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be  defined.
 * Extensions to the model generator
 * Option to export tables as Typst files
 * The video recording of animations can now optionally be started with a delay.

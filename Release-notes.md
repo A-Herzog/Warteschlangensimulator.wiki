@@ -1,5 +1,6 @@
 ## Plans for version 5.7.0 (autumn 2024)
 
+* New supported distribution: Negative hypergeometric distribution
 * At hold stations an optional maximum holding time can be defined now.
 * At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be  defined.
 * Extensions to the model generator

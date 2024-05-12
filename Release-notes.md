@@ -1,6 +1,6 @@
 ## Plans for version 5.7.0 (autumn 2024)
 
-* New supported distributions: Negative hypergeometric distribution, U-quadratic distribution and reciprocal distribution
+* New supported distributions: Negative hypergeometric distribution, U-quadratic distribution, reciprocal distribution and Kumaraswamy distribution
 * It can now be set whether the decimal separator to be used is to be selected according to the operating system default or according to the program language setting.
 * At hold stations an optional maximum holding time can be defined now.
 * At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be  defined.

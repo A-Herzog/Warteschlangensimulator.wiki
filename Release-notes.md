@@ -8,6 +8,7 @@
 * Option to export tables as Typst files
 * The video recording of animations can now optionally be started with a delay.
 * Three new models have been added to the example models list.
+* [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
 * [Fix] Loading models via command-line argument was not working.
 
 ## Version 5.6.0 (2024-03-25)

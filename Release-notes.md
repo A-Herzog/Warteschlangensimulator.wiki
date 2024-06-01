@@ -8,6 +8,7 @@
 * Option to export tables as Typst files
 * The video recording of animations can now optionally be started with a delay.
 * Three new models have been added to the example models list.
+* When loading multi client type specific service or delay time the new values will now be displayed in a preview dialog.
 * [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
 * [Fix] Loading models via command-line argument was not working.
 

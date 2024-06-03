@@ -3,7 +3,7 @@
 * New supported distributions: Negative hypergeometric distribution, U-quadratic distribution, reciprocal distribution, Kumaraswamy distribution, Irwin-Hall distribution, sine distribution and arcsine distribution
 * It can now be set whether the decimal separator to be used is to be selected according to the operating system default or according to the program language setting.
 * At hold stations an optional maximum holding time can be defined now.
-* At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be  defined.
+* At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be defined.
 * In the probability distribution editors now distributions can be transfered to calculation expressions via the context menu.
 * Extensions to the model generator
 * Option to export tables as Typst files

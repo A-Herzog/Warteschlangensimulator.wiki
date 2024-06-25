@@ -6,7 +6,7 @@ But if you want to build it from scatch, this is quite easy, too:
 
 ### Required tools for building the project
 
-* Java Development Kit, version 11 or higher ([adoptopenjdk.net](https://adoptopenjdk.net/) or [www.graalvm.org](https://www.graalvm.org))
+* Java Development Kit, version 11 or higher (for example from [Adoptium.net](https://adoptium.net/))
 * NSIS ([nsis.sourceforge.io](https://nsis.sourceforge.io))
 * LaTeX for building the documentation pdfs
 * Maven (no need for manual installation if using Eclipse)

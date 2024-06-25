@@ -19,7 +19,7 @@ All other tools and dependencies will be downloaded during build process by Mave
 * Eclipse Web Developer Tools (via Eclipse Marketplace; to get syntax highlighting in the html help files)
 * SpotBugs Eclipse plugin (via Eclipse Marketplace; to scan for potential bugs)
 * Better PO editor ([github.com/mlocati/betterpoeditor](https://github.com/mlocati/betterpoeditor); for easier editing the language files)
-* TeXnicCenter (www.texniccenter.org; for easier editing/building the LaTeX documentation)
+* VS Code &amp; LaTeX extension (for easier editing the LaTeX documentation)
 
 ## Steps to build using Eclipse
 

@@ -15,6 +15,7 @@
 * Counter stations are now also taken into account when automatically creating output values for parameter series.
 * [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
 * [Fix] Loading models via command-line argument was not working.
+* [Fix] In some statistical tables, column headings for quantile information were displayed even if no quantiles were recorded.
 
 ## Version 5.6.0 (2024-03-25)
 

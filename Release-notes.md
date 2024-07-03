@@ -13,6 +13,7 @@
 * The analog clock animation element can now also optionally display the time as a digital value.
 * When loading multi client type specific service or delay time the new values will now be displayed in a preview dialog.
 * Counter stations are now also taken into account when automatically creating output values for parameter series.
+* A rotation angle can now be optionally specified for rectangles.
 * [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
 * [Fix] Loading models via command-line argument was not working.
 * [Fix] In some statistical tables, column headings for quantile information were displayed even if no quantiles were recorded.

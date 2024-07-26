@@ -14,6 +14,7 @@
 * When loading multi client type specific service or delay time the new values will now be displayed in a preview dialog.
 * Counter stations are now also taken into account when automatically creating output values for parameter series.
 * A rotation angle can now be optionally specified for rectangles.
+* Individual columns can now also be copied from statistics tables via the context menu.
 * Faster loading of statistic files
 * [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
 * [Fix] Loading models via command-line argument was not working.

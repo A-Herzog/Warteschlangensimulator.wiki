@@ -8,7 +8,7 @@
 * User-defined functions can now optionally be defined on model basis.
 * User-defined functions can use script code now.
 * Extensions to the model generator
-* Option to export tables as Typst files
+* Option to export texts and tables as Typst files
 * The video recording of animations can now optionally be started with a delay.
 * Three new models have been added to the example models list.
 * The analog clock animation element can now also optionally display the time as a digital value.

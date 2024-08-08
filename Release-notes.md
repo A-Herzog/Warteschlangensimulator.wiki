@@ -5,8 +5,9 @@
 * At hold stations an optional maximum holding time can be defined now.
 * At source stations an additional condition that has to be fulfilled for an arrival to be executed can now optionally be defined.
 * In the probability distribution editors now distributions can be transfered to calculation expressions via the context menu.
-* Extensions to the model generator
+* User-defined functions can now optionally be defined on model basis.
 * User-defined functions can use script code now.
+* Extensions to the model generator
 * Option to export tables as Typst files
 * The video recording of animations can now optionally be started with a delay.
 * Three new models have been added to the example models list.

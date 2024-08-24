@@ -19,6 +19,7 @@
 * Individual columns can now also be copied from statistics tables via the context menu.
 * Faster loading of statistic files
 * [Fix] When choosing to use the OS default layout as theme in the setup dialog the selection was not saved.
+* [Fix] If calculation expressions containing a semicolon were used as arrival batch sizes, these were not loaded correctly from saved model files.
 * [Fix] Loading models via command-line argument was not working.
 * [Fix] In some statistical tables, column headings for quantile information were displayed even if no quantiles were recorded.
 

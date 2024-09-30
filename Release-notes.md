@@ -1,4 +1,4 @@
-## Plans for version 5.7.0 (autumn 2024)
+## Version 5.7.0 (2024-09-30)
 
 * New supported distributions: Negative hypergeometric distribution, U-quadratic distribution, reciprocal distribution, Kumaraswamy distribution, Irwin-Hall distribution, sine distribution and arcsine distribution
 * It can now be set whether the decimal separator to be used is to be selected according to the operating system default or according to the program language setting.

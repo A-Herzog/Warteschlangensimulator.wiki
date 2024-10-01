@@ -17,6 +17,14 @@ This model represents a simple M/M/1 system. The inter-arrival times and the ser
 
 ***
 
+## Simple start model
+![Simple start model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Starter.png)
+
+This model can be used as a starting point for your own initial experiments with  Warteschlangensimulator verwendet werden.
+
+
+***
+
 ## Call center model
 ![Call center model](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_Callcenter.png)
 
@@ -384,6 +392,22 @@ In the default case, the service time at a process station is determined after t
 
 ***
 
+## Operators with different speeds at one process station
+![Operators with different speeds at one process station](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MultiServiceSpeed.png)
+
+On average, a clients arrives at the system every E[I]=60 seconds. There are 4 slow operators (E[S]=300 seconds) and 4 fast operators (E[S]=200 seconds) available. The slow operators may be cheaper per service process and are therefore preferred.
+
+
+***
+
+## Load differentiation via minimum waiting times
+![Load differentiation via minimum waiting times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MinimumWaitingTimes.png)
+
+If the utilization of capacity between differently priced process stations is to be differentiated as much as possible, this can be done using appropriate allocation strategies. If this is not sufficient, additional minimum waiting times can be used before the more expensive station can be accessed. In contrast to pure allocation strategies, however, these worsen the client-specific parameters of the system.
+
+
+***
+
 ## Law of large numbers
 ![Law of large numbers](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_GesetzDerGroßenZahlen.png)
 
@@ -436,4 +460,3 @@ The bus-stop paradox is a well-known phenomenon from queuing theory. If passenge
 ![Histograms of different probability distributions](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_RandomNumberGenerators.png)
 
 In this model, random numbers are generated via several delay stations according to the uniform distribution, the triangular distribution, the log-normal distribution, the exponential distribution, the gamma distribution and the Weibull distribution. The histograms of the random numbers generated are displayed.
-

@@ -1,3 +1,21 @@
+## Plans for version 5.8.0 (spring 2025)
+
+* New station type: Table
+* New supported distributions: Geometric distribution and Wigner half-circle distribution 
+* Function for graphical log file analysis
+* User-defined functions can use Java code now.
+* Function for automatic partial or complete realignment of a model's station
+* The distribution fitter now works much faster and displays the results more clearly.
+* Text elements can now also be displayed rotated.
+* The statistics report generator now can also export data as Typst files. 
+* It is now possible to configure that more decimal digits are output when exporting statistics tables than are to be displayed in the program itself.
+* In distribution editors, the expected value is now also shown in the distribution plotter.
+* An edit menu is now also available in submodel editor dialogs.
+* [Fix] User-defined Javascript-based functions were not evaluated each time they were called if they were called with parameters with constant values.
+* [Fix] At script-based delay stations, numerical values returned as strings were not recognized.
+* [Fix] Loading list-based fast access filters via file drag&amp;drop did not work.
+* [Fix] In LaTeX-based statistical reports, umlauts were displayed incorrectly in tables. 
+
 ## Version 5.7.0 (2024-09-30)
 
 * New supported distributions: Negative hypergeometric distribution, U-quadratic distribution, reciprocal distribution, Kumaraswamy distribution, Irwin-Hall distribution, sine distribution and arcsine distribution

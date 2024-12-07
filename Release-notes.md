@@ -4,6 +4,7 @@
 * New supported distributions: Geometric distribution and Wigner half-circle distribution 
 * Function for graphical log file analysis
 * User-defined functions can use Java code now.
+* For global variables, a new starting value can now optionally be requested via dialog at the start of a simulation or animation.
 * Function for automatic partial or complete realignment of a model's station
 * The distribution fitter now works much faster and displays the results more clearly.
 * Text elements can now also be displayed rotated.

@@ -1,7 +1,7 @@
 ## Plans for version 5.8.0 (spring 2025)
 
 * New station type: Table
-* New supported distributions: Geometric distribution and Wigner half-circle distribution 
+* New supported distributions: Geometric distribution, logarithmic distribution and Wigner half-circle distribution 
 * Function for graphical log file analysis
 * User-defined functions can use Java code now.
 * For global variables, a new starting value can now optionally be requested via dialog at the start of a simulation or animation.

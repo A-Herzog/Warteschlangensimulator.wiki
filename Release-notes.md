@@ -11,6 +11,7 @@
 * The statistics report generator now can also export data as Typst files. 
 * It is now possible to configure that more decimal digits are output when exporting statistics tables than are to be displayed in the program itself.
 * In distribution editors, the expected value is now also shown in the distribution plotter.
+* In distribution editors at station as a new option data can be copied from other stations.
 * An edit menu is now also available in submodel editor dialogs.
 * [Fix] User-defined Javascript-based functions were not evaluated each time they were called if they were called with parameters with constant values.
 * [Fix] At script-based delay stations, numerical values returned as strings were not recognized.

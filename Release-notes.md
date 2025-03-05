@@ -4,6 +4,7 @@
 * New supported distributions: Geometric distribution, logarithmic distribution and Wigner half-circle distribution 
 * Function for graphical log file analysis
 * User-defined functions can use Java code now.
+* It is now possible to choose between different random number generators.
 * In distribution editors, an information page with further details on the respective distribution can now be opened for the most important distributions.
 * For global variables, a new starting value can now optionally be requested via dialog at the start of a simulation or animation.
 * Function for automatic partial or complete realignment of a model's station

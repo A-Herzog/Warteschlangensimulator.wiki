@@ -1,4 +1,8 @@
-## Plans for version 5.8.0 (spring 2025)
+<!--
+## Plans for version 5.9.0 (autumn 2025)
+-->
+
+## Version 5.8.0 (2025-04-07)
 
 * New station type: Table
 * New supported distributions: Geometric distribution, logarithmic distribution and Wigner half-circle distribution 

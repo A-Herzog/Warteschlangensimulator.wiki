@@ -260,7 +260,8 @@ Waiting cancelation occur particularly in customer service systems. When setting
 ## Combined open and closed queueing system
 ![Combined open and closed queueing system](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_BatchMultiClientType.png)
 
-null
+Combines an open and a closed queueing system: Clients of types A and B arrive and are served by 3 operators. Temporary batches of one client and one operator are formed. Clients and operator move through the system together. At the exit, the batches are separated again: the clients leave the system and the operators are routed back to the start.
+
 
 ***
 
@@ -404,6 +405,14 @@ On average, a clients arrives at the system every E[I]=60 seconds. There are 4 s
 ![Load differentiation via minimum waiting times](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_MinimumWaitingTimes.png)
 
 If the utilization of capacity between differently priced process stations is to be differentiated as much as possible, this can be done using appropriate allocation strategies. If this is not sufficient, additional minimum waiting times can be used before the more expensive station can be accessed. In contrast to pure allocation strategies, however, these worsen the client-specific parameters of the system.
+
+
+***
+
+## Customer satisfaction at FIFO and LIFO
+![Customer satisfaction at FIFO and LIFO](https://raw.githubusercontent.com/A-Herzog/Warteschlangensimulator/master/Images/ExampleModel_SatisfactionFIFOLIFO.png)
+
+The FIFO and LIFO queuing disciplines lead to the same average waiting time for customers. However, the variance in waiting times is higher in the LIFO case than in the FIFO case. Depending on how customer satisfaction is derived from the customer waiting time, this can be higher in the LIFO case than in the FIFO case.
 
 
 ***

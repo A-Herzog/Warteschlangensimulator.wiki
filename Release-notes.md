@@ -1,6 +1,7 @@
 ## Plans for version 5.9.0 (autumn 2025)
 
 * New supported distribution: Cosine distribution
+* 10 different pseudo-random number generators are now supported.
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
 
 ## Version 5.8.0 (2025-04-07)

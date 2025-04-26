@@ -2,6 +2,7 @@
 
 * New supported distributions: Cosine distribution and Log-Gamma distribution
 * 10 different pseudo-random number generators are now supported.
+* At statistics stations, statistical values can now also be recorded per interval.
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
 
 ## Version 5.8.0 (2025-04-07)

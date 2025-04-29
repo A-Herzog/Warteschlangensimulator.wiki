@@ -25,6 +25,7 @@ Probability distributions supported in Warteschlangensimulator:
 | HalfNormal | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HalfNormal" target="_blank">Yes</a> |
 | HyperbolicSecant | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HyperbolicSecant" target="_blank">Yes</a> |
 | Hypergeometric | Discrete | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Hypergeometric" target="_blank">Yes</a> |
+| InverseGamma | Continuous | Yes (*) | No | No |
 | InverseGaussian | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=InverseGaussian" target="_blank">Yes</a> |
 | IrwinHall | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=IrwinHall" target="_blank">Yes</a> |
 | JohnsonSU | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=JohnsonSU" target="_blank">Yes</a> |

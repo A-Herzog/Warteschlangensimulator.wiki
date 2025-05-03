@@ -62,4 +62,6 @@ Probability distributions supported in Warteschlangensimulator:
 | WignerSemicircle | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=WignerSemicircle" target="_blank">Yes</a> |
 | Zeta | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Zeta" target="_blank">Yes</a> |
 
+"Use" and "Fit" refers to Warteschlangensimulator. "WebApp" is the probability distribution viewer web app.
+
 (*) = Not supported in version 5.8. Will be supported in version 5.9.

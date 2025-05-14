@@ -4,6 +4,7 @@
 * 10 different pseudo-random number generators are now supported.
 * At statistics stations, statistical values can now also be recorded per interval.
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
+* [Fix] Improved text rendering when exporting models as svg and eps files.
 
 ## Version 5.8.0 (2025-04-07)
 

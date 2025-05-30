@@ -4,6 +4,7 @@
 * 10 different pseudo-random number generators are now supported.
 * At statistics stations, statistical values can now also be recorded per interval.
 * Models can now also be exported as TikZ LaTeX drawings.
+* Counting density values are now displayed in the distribution editor for discrete probability distributions.
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
 * [Fix] Improved text rendering when exporting models as svg and eps files.
 

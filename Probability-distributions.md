@@ -35,7 +35,7 @@ Probability distributions supported in Warteschlangensimulator:
 | Logarithmic | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Logarithmic" target="_blank">Yes</a> |
 | Logistic | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Logistic" target="_blank">Yes</a> |
 | LogCauchy | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=LogCauchy" target="_blank">Yes</a> |
-| LogGamma | Continuous | Yes (*) | No | No |
+| LogGamma | Continuous | Yes (*) | No | <a href="https://a-herzog.github.io/Distributions/?distribution=LogGamma" target="_blank">Yes</a> |
 | LogLogistic | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=LogLogistic" target="_blank">Yes</a> |
 | LogNormal | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=LogNormal" target="_blank">Yes</a> |
 | MaxwellBoltzmann | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=MaxwellBoltzmann" target="_blank">Yes</a> |

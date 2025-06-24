@@ -1,5 +1,6 @@
 ## Plans for version 5.9.0 (autumn 2025)
 
+* New station type: Multi type assignment
 * New supported distributions: Cosine distribution, Log-Gamma distribution and Inverse gamma distribution
 * 14 different pseudo-random number generators are now supported.
 * At statistics stations, statistical values can now also be recorded per interval.
@@ -7,6 +8,7 @@
 * Counting density values are now displayed in the distribution editor for discrete probability distributions.
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
 * [Fix] Improved text rendering when exporting models as svg and eps files.
+* [Fix] The assignment of client types at a decide station in "Sequential" mode with multiples per output greater than 1 lead to the simulation being aborted.
 
 ## Version 5.8.0 (2025-04-07)
 

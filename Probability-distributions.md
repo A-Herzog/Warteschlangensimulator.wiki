@@ -10,6 +10,7 @@ Probability distributions supported in Warteschlangensimulator:
 | Cauchy | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Cauchy" target="_blank">Yes</a> |
 | Chi | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Chi" target="_blank">Yes</a> |
 | Chi2 | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Chi2" target="_blank">Yes</a> |
+| ContinuousBernoulli | Continuous | Yes (*) | No | No |
 | Cosine | Continuous | Yes (*) | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Cosine" target="_blank">Yes</a> |
 | DiscreteUniform | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=DiscreteUniform" target="_blank">Yes</a> |
 | Empirical  | Continuous | Yes | No | No |

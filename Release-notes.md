@@ -10,6 +10,7 @@
 * The values of multi counters can now also be queried using a calculation command.
 * [Fix] Improved text rendering when exporting models as svg and eps files.
 * [Fix] The assignment of client types at a decide station in "Sequential" mode with multiples per output greater than 1 lead to the simulation being aborted.
+* [Fix] With random numbers generated via the “randomIntRange” calculation command, the frequency for the boundary values could be incorrect.
 * [Fix] Models created by the model generator could extend upwards out of the drawing area if forwarding was configured.
 
 ## Version 5.8.0 (2025-04-07)

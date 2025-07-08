@@ -48,7 +48,7 @@ Probability distributions supported in Warteschlangensimulator:
 | Pert | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Pert" target="_blank">Yes</a> |
 | Poisson | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Poisson" target="_blank">Yes</a> |
 | Power | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Power" target="_blank">Yes</a> |
-| Rademacher | Discrete | Yes| Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Rademacher" target="_blank">Yes</a> |
+| Rademacher | Discrete | Yes (*)| Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Rademacher" target="_blank">Yes</a> |
 | Rayleigh | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Rayleigh" target="_blank">Yes</a> |
 | Reciprocal | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Reciprocal" target="_blank">Yes</a> |
 | SawtoothLeft| Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=SawtoothLeft" target="_blank">Yes</a> |

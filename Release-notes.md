@@ -1,7 +1,7 @@
 ## Plans for version 5.9.0 (autumn 2025)
 
 * New station type: Multi type assignment
-* New supported distributions: Cosine distribution, Log-Gamma distribution, Inverse gamma distribution and Continuous Bernoulli distribution
+* New supported distributions: Cosine distribution, Log-Gamma distribution, Inverse gamma distribution, Continuous Bernoulli distribution and Generalized Rademacher distribution
 * 14 different pseudo-random number generators are now supported.
 * At statistics stations, statistical values can now also be recorded per interval.
 * Models can now also be exported as TikZ LaTeX drawings.

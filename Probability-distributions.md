@@ -23,6 +23,7 @@ Probability distributions supported in Warteschlangensimulator:
 | GaussKuzmin| Discrete | No | No | <a href="https://a-herzog.github.io/Distributions/?distribution=GaussKuzmin" target="_blank">Yes</a> |
 | Geometric | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Geometric" target="_blank">Yes</a> |
 | Gumbel | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Gumbel" target="_blank">Yes</a> |
+| HalfCauchy | Continuous | Yes (*) | No | No |
 | HalfNormal | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HalfNormal" target="_blank">Yes</a> |
 | HyperbolicSecant | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HyperbolicSecant" target="_blank">Yes</a> |
 | Hypergeometric | Discrete | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Hypergeometric" target="_blank">Yes</a> |

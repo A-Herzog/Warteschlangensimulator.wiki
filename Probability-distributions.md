@@ -47,6 +47,7 @@ Probability distributions supported in Warteschlangensimulator:
 | OnePoint | Discrete | Yes | Yes | No |
 | Pareto | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Pareto" target="_blank">Yes</a> |
 | Pert | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Pert" target="_blank">Yes</a> |
+| Planck| Discrete | Yes (*) | Yes | No |
 | Poisson | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Poisson" target="_blank">Yes</a> |
 | Power | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Power" target="_blank">Yes</a> |
 | Rademacher | Discrete | Yes (*)| Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Rademacher" target="_blank">Yes</a> |

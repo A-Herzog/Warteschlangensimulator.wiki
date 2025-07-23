@@ -14,6 +14,7 @@
 * [Fix] With random numbers generated via the “randomIntRange” calculation command, the frequency for the boundary values could be incorrect.
 * [Fix] An image set as a model background could not be removed again.
 * [Fix] Models created by the model generator could extend upwards out of the drawing area if forwarding was configured.
+* [Fix] When loading data via a DDE connection, numerical values might not have been recognized as such.
 
 ## Version 5.8.0 (2025-04-07)
 

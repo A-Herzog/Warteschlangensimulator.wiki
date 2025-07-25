@@ -9,6 +9,7 @@
 * Faster generation of pseudo-random numbers if one of the non-standard random number generators is selected.
 * The values of multi counters can now also be queried using a calculation command.
 * Multiple actions can now optionally be defined for a trigger at action stations.
+* DDE sources can now be set so that time specifications are interpreted as inter-arrival times instead of absolute times.
 * [Fix] Improved text rendering when exporting models as svg and eps files.
 * [Fix] The assignment of client types at a decide station in "Sequential" mode with multiples per output greater than 1 lead to the simulation being aborted.
 * [Fix] With random numbers generated via the “randomIntRange” calculation command, the frequency for the boundary values could be incorrect.

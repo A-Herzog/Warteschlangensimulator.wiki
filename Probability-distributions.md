@@ -6,7 +6,7 @@ Probability distributions supported in Warteschlangensimulator:
 | Beta | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Beta" target="_blank">Yes</a> |
 | Bernoulli | Discrete | No | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Bernoulli" target="_blank">Yes</a> |
 | Binomial | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Binomial" target="_blank">Yes</a> |
-| Boltzmann | Discrete | Yes (*) | No | No |
+| Boltzmann | Discrete | Yes (*) | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Boltzmann" target="_blank">Yes</a> |
 | Borel | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Borel" target="_blank">Yes</a> |
 | Cauchy | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Cauchy" target="_blank">Yes</a> |
 | Chi | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Chi" target="_blank">Yes</a> |

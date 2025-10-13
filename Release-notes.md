@@ -1,4 +1,4 @@
-## Plans for version 5.9.0 (autumn 2025)
+## Version 5.9.0 (2025-10-13)
 
 * New station type: Multi type assignment
 * New supported distributions: Cosine distribution, Log-Gamma distribution, Inverse gamma distribution, Continuous Bernoulli distribution, Generalized Rademacher distribution, Half Cauchy distribution, Planck distribution, Log-Laplace distribution and Boltzmann distribution
@@ -17,6 +17,7 @@
 * [Fix] An image set as a model background could not be removed again.
 * [Fix] Models created by the model generator could extend upwards out of the drawing area if forwarding was configured.
 * [Fix] When loading data via a DDE connection, numerical values might not have been recognized as such.
+
 
 ## Version 5.8.0 (2025-04-07)
 
@@ -40,6 +41,7 @@
 * [Fix] At script-based delay stations, numerical values returned as strings were not recognized.
 * [Fix] Loading list-based fast access filters via file drag&amp;drop did not work.
 * [Fix] In LaTeX-based statistical reports, umlauts were displayed incorrectly in tables. 
+
 
 ## Version 5.7.0 (2024-09-30)
 
@@ -67,6 +69,7 @@
 * [Fix] Loading models via command-line argument was not working.
 * [Fix] In some statistical tables, column headings for quantile information were displayed even if no quantiles were recorded.
 
+
 ## Version 5.6.0 (2024-03-25)
 
 * A Java runtime environment in version 11 or higher (instead of 8 or higher previously) is now required.
@@ -93,6 +96,7 @@
 * [Fix] Positive client numbers were incorrectly reported in the statistics for type assignment stations.
 * [Fix] The generated code when exporting models containing link elements as html files contained errors.
 
+
 ## Version 5.5.0 (2023-09-25)
 
 * New station type: Link
@@ -110,12 +114,14 @@
 * [Fix] The remove buttons for individual targets in the edit dialog for multiple teleport stations did not work correctly in some cases.
 * [Fix] Undo/redo did not work in many text fields.
 
+
 ## Version 5.4.1 (2023-05-18)
 
 * New supported distribution: Student t-distribution
 * [Fix] On systems with many CPU cores at multi core mode simulation initializing of models using script code at stations could fail.
 * [Fix] In English program mode loading of barrier elements data from xml model files could fail.
 * [Fix] Generating reports about probability distributions in the calculator dialog could fail for some distribution types.
+
 
 ## Version 5.4.0 (2023-05-08)
 
@@ -146,6 +152,7 @@
 * [Fix] The alarm station did not work correctly until now.
 * [Fix] The calculation commands for querying the station-specific histogram data for time values during a running animation did not work correctly.
 * [Fix] In the settings dialog for checkbox elements, the value for the unselected state was not saved correctly.
+
 
 ## Version 5.3.0 (2022-12-19)
 
@@ -185,6 +192,7 @@
 * [Fix] In the waiting and service times tables in the statistics the residence times were missing.
 * [Fix] When centering the model, the zoom factor was previously taken into account incorrectly.
 
+
 ## Version 5.2.0 (2022-08-08)
 
 * At process stations, clients of the same type can now optionally be automatically grouped into campaigns.
@@ -222,6 +230,7 @@
 * [Fix] At some animation elements fonts were displayed at zoom levels not equal to 100% in wrong sizes.
 * [Fix] In some cases, images in picture elements were displayed with wrong aspect ratio.
 
+
 ## Version 5.1.0 (2022-03-07)
 
 * Option to record the total time a client spends at a station (sum over repeated visits)
@@ -258,6 +267,7 @@
 * [Fix] If an optimization based on a genetic algorithm was cancelled, the process did not stop immediately in all cases.
 * [Fix] If an animation was executed in single step mode, the counter values under the station boxes were not always updated after each event.
 * [Fix] At Save and Exit stations the client data field with the highest index was not saved.
+
 
 ## Version 5.0.0 (2021-11-03)
 
@@ -301,6 +311,7 @@
 * [Fix] When closing a "Script results as text" edit dialog, the entered Java code was not automatically checked.
 * [Fix] "Script results as text" elements could not output line breaks until now.
 * [Fix] If a model using external client sources was repeatedly simulated, an incorrect number of client arrivals was sometimes displayed in the status bar during the simulation.
+
 
 ## Version 4.9.0 (2021-06-28)
 
@@ -384,6 +395,7 @@
 * [Fix] The background image was not scaled when zooming the drawing surface.
 * [Fix] When exporting models as images, background images were not taken into account.
 
+
 ## Version 4.7.1 (2021-01-12)
 
 * The simulation web server now also offers a REST interface.
@@ -393,6 +405,7 @@
 * [Fix] The edit dialog for decide stations could not be opened.
 * [Fix]  Simulation terminated not always correctly.
 * [Fix] The user-defined colors for the client types were not used in all diagrams.
+
 
 ## Version 4.7.0 (2021-01-04)
 
@@ -429,6 +442,7 @@
 * [Fix] If multiple arrival batch sizes were defined at a source station, the dialog for defining the corresponding rates could become larger than the display area.
 * [Fix] In the statistics viewer, the hotkeys Ctrl+C and Ctrl+Ins to copy the current output did not work.
 
+
 ## Version 4.6.0 (2020-10-05)
 
 * When comparing the simulation results with the analytical formulas, reasons for possible discrepancies and the limits of the theoretical models are now listed.
@@ -463,6 +477,7 @@
 * [Fix] The station overview in the statistics viewer could have been incomplete.
 * [Fix] When changing the order of the entries in the edit dialog of a statistics station, the entries were partially damaged. 
 * [Fix] The settings for the number of decimal digits to be displayed were ignored on the statistics page for comparison with the analytical models.
+
 
 ## Version 4.5.0 (2020-08-03)
 

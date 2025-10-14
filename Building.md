@@ -15,7 +15,7 @@ All other tools and dependencies will be downloaded during build process by Mave
 
 ## Recommended tools for editing/building the project
 
-* Eclipse (www.eclipse.org)[gttps://www.eclipse.org]
+* Eclipse ([www.eclipse.org](https://www.eclipse.org))
 * Eclipse Web Developer Tools (via Eclipse Marketplace; to get syntax highlighting in the html help files)
 * SpotBugs Eclipse plugin (via Eclipse Marketplace; to scan for potential bugs)
 * Better PO editor ([github.com/mlocati/betterpoeditor](https://github.com/mlocati/betterpoeditor); for easier editing the language files)

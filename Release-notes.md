@@ -1,3 +1,9 @@
+## Plans for version 6.0.0 (spring 2026)
+
+* More design options for data series in animation line charts.
+* Added generator from the C standard library as an additional optional pseudo-random number generator.
+
+
 ## Version 5.9.0 (2025-10-13)
 
 * New station type: Multi type assignment

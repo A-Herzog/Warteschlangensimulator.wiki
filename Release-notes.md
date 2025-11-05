@@ -2,6 +2,7 @@
 
 * More design options for data series in animation line charts.
 * Added generator from the C standard library as an additional optional pseudo-random number generator.
+* In the station editing dialogs, one can now switch directly to the edit dialog of the immediately preceding and immediately following element.
 
 
 ## Version 5.9.0 (2025-10-13)

@@ -4,6 +4,7 @@ Pseudo random number generators supported in Warteschlangensimulator:
 | --- | --- | --- | --- |
 | ThreadLocalRandom | <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/ThreadLocalRandom.html">JavaDoc</a> | <a href="https://en.wikipedia.org/wiki/Linear_congruential_generator">Wikipedia</a> |  LCG + Mix function, default PRNG in Warteschlangensimulator |
 | Random | <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Random.html">JavaDoc</a> | <a href="https://en.wikipedia.org/wiki/Linear_congruential_generator">Wikipedia</a> | LCG, not using the lower bits of internal state |
+| SecureRandom | <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/security/SecureRandom.html">JavaDoc</a> | | cryptographically secure, slow, (*) |
 | Well512a | <a href="https://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/random/Well512a.html">JavaDoc</a> | <a href="https://en.wikipedia.org/wiki/Well_equidistributed_long-period_linear">Wikipedia</a> | |
 | Well1024a | <a href="https://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/random/Well1024a.html">JavaDoc</a> | <a href="https://en.wikipedia.org/wiki/Well_equidistributed_long-period_linear">Wikipedia</a> | |
 | Well19937a | <a href="https://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/random/Well19937a.html">JavaDoc</a> | <a href="https://en.wikipedia.org/wiki/Well_equidistributed_long-period_linear">Wikipedia</a> | |

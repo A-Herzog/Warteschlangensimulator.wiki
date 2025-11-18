@@ -1,7 +1,7 @@
 ## Plans for version 6.0.0 (spring 2026)
 
 * More design options for data series in animation line charts.
-* Added generator from the C standard library as an additional optional pseudo-random number generator.
+* Added SecureRandom and generator from the C standard library as additional optional pseudo-random number generators.
 * In the station editing dialogs, one can now switch directly to the edit dialog of the immediately preceding and immediately following element.
 
 

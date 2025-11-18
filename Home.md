@@ -32,6 +32,7 @@ An **overview of the features** including some **screenshots** can be found on t
 * [[Supported platforms|Supported platforms]]
 * [[Supported probability distributions|Probability-distributions]]
 * [[Linux UI scaling|Linux-UI-scaling]]
+* [[Silent installation|Silent installation]]
 
 ## For developers
 

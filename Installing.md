@@ -26,6 +26,15 @@ Warteschlangensimulator is available in two binary formats: As a Windows install
 
 When using the Windows installer there are two modes: Installing Warteschlangensimulator in user-mode and installing Warteschlangensimulator in admin-mode. The user-mode does not need admin rights and installations of this type can be automatically updated by the built-in updater. On the other side the admin-mode installation (which obviously requires admin rights) allows to use one installation on all user accounts on the computer.
 
+### Installation path for user-mode installation:
+
+`%Appdata%\Warteschlangensimulator`
+(which results in `C:\Users\<UserID>\AppData\Roaming\Warteschlangensimulator`)
+
+### Installation path for admin-mode installation:
+
+`C:\Program Files\Warteschlangensimulator`
+
 ## Running Warteschlangensimulator on a server
 
 Warteschlangensimulator can also be ran on a remote server in command-line mode. Because all model, statistics etc. file are completely system independent, models can be created on a slow Windows desktop computer and the corresponding simulation can be performed on a fast remote Linux server. See the [[reference page|References]] for a list of all command-line parameters.

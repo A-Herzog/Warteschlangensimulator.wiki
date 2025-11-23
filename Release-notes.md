@@ -1,5 +1,6 @@
 ## Plans for version 6.0.0 (spring 2026)
 
+* Pseudo-random numbers can now be generated according to the phase type distribution.
 * More design options for data series in animation line charts.
 * Added SecureRandom and generator from the C standard library as additional optional pseudo-random number generators.
 * In the station editing dialogs, one can now switch directly to the edit dialog of the immediately preceding and immediately following element.

@@ -4,6 +4,7 @@
 * More design options for data series in animation line charts.
 * Added SecureRandom and generator from the C standard library as additional optional pseudo-random number generators.
 * In the station editing dialogs, one can now switch directly to the edit dialog of the immediately preceding and immediately following element.
+* Improved Look&Feel under Linux
 
 
 ## Version 5.9.0 (2025-10-13)

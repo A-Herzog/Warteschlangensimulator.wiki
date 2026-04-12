@@ -5,6 +5,7 @@
 * Added SecureRandom and generator from the C standard library as additional optional pseudo-random number generators.
 * In the station editing dialogs, one can now switch directly to the edit dialog of the immediately preceding and immediately following element.
 * Improved Look&Feel under Linux
+* Significant acceleration in the generation of pseudo-random numbers following the gamma distribution and the normal distribution when using the standard pseudo-random number generator ThreadLocalRandom.
 
 
 ## Version 5.9.0 (2025-10-13)

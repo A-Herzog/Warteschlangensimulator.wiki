@@ -1,4 +1,4 @@
-## Plans for version 6.0.0 (spring 2026)
+## Version 6.0.0 (2026-04-20)
 
 * Pseudo-random numbers can now be generated according to the phase type distribution.
 * More design options for data series in animation line charts.

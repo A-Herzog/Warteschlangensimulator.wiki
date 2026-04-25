@@ -1,7 +1,7 @@
 Probability distributions supported in Warteschlangensimulator:
 
-| Distribution | Type | Use | Fit | WebApp | Pseudorandom number generation
-| --- | --- | --- | --- | --- |
+| Distribution | Type | Use | Fit | WebApp | Pseudorandom number generation |
+| --- | --- | --- | --- | --- | --- |
 | Arcsine | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Arcsine" target="_blank">Yes</a> | Inversion method |
 | Beta | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Beta" target="_blank">Yes</a> | Direct method (Cheng's algorithm) |
 | Bernoulli | Discrete | No | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Bernoulli" target="_blank">Yes</a> | Bisection method |
@@ -22,9 +22,9 @@ Probability distributions supported in Warteschlangensimulator:
 | Frechet | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Frechet" target="_blank">Yes</a> | Inversion method |
 | Gamma | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Gamma" target="_blank">Yes</a> | Bisection method |
 | GaussKuzmin| Discrete | No | No | <a href="https://a-herzog.github.io/Distributions/?distribution=GaussKuzmin" target="_blank">Yes</a> |
-| Geometric | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Geometric" target="_blank">Yes</a> |
-| Gumbel | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Gumbel" target="_blank">Yes</a> |
-| HalfCauchy | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=HalfCauchy" target="_blank">Yes</a> |
+| Geometric | Discrete | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Geometric" target="_blank">Yes</a> | Summing PDF values |
+| Gumbel | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=Gumbel" target="_blank">Yes</a> | Bisection method |
+| HalfCauchy | Continuous | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=HalfCauchy" target="_blank">Yes</a> | Inversion method |
 | HalfNormal | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HalfNormal" target="_blank">Yes</a> |
 | HyperbolicSecant | Continuous | Yes | Yes | <a href="https://a-herzog.github.io/Distributions/?distribution=HyperbolicSecant" target="_blank">Yes</a> |
 | Hypergeometric | Discrete | Yes | No | <a href="https://a-herzog.github.io/Distributions/?distribution=Hypergeometric" target="_blank">Yes</a> |

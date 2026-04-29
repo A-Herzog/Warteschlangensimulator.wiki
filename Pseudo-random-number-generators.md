@@ -26,6 +26,7 @@ Pseudo random number generators supported in Warteschlangensimulator:
 | L128X256Mix | <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/package-summary.html">JavaDoc</a> | <a href="https://dl.acm.org/doi/10.1145/3485525">LXM paper</a> | Requires Java 17 or later (*) |
 | L128X1024Mix | <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/random/package-summary.html">JavaDoc</a> | <a href="https://dl.acm.org/doi/10.1145/3485525">LXM paper</a> | Requires Java 17 or later (*) |
 | Drand48 | <a href="https://github.com/A-Herzog/Warteschlangensimulator/blob/master/SimSystem/src/main/java/mathtools/distribution/tools/Drand48.java">Implementation</a> | <a href="https://en.wikipedia.org/wiki/Linear_congruential_generator">Wikipedia</a> | LCG, not using the lower bits of internal state |
+| Drand48Mix | <a href="https://github.com/A-Herzog/Warteschlangensimulator/blob/master/SimSystem/src/main/java/mathtools/distribution/tools/Drand48Mix.java">Implementation</a> | <a href="https://en.wikipedia.org/wiki/Linear_congruential_generator">Wikipedia</a> | Drand48 + Mix function from L32X64Mix (*) |
 
 (*) = Not supported in version 6.0; will be supported in version 6.1.
 

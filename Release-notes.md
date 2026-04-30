@@ -1,6 +1,7 @@
 ## Plans for version 6.1.0 (autumn/winter 2026)
 
 * If the simulator is running on Java 17 or later, 8 additional pseudo-random number generators from the JDK are available.
+* Added Drand48Mix as additional optional pseudo-random number generator.
 * When recording the autocorrelation, you can now set the step size.
 * [Fix] Overwrite warning dialog is shown twice.
 

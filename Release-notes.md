@@ -4,6 +4,7 @@
 * Added Drand48Mix as additional optional pseudo-random number generator.
 * When recording the autocorrelation, you can now set the step size.
 * [Fix] Overwrite warning dialog is shown twice.
+* [Fix] The Linux startup scripts did not work if the path contained a space.
 
 ## Version 6.0.0 (2026-04-20)
 

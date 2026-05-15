@@ -1,4 +1,4 @@
-Pseudo random number generators supported in Warteschlangensimulator:
+Pseudorandom number generators supported in Warteschlangensimulator:
 
 | Name | Implementation details | Info | Notes |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@ Pseudo random number generators supported in Warteschlangensimulator:
 
 The generatores marked as "requires Java 17 or later" are loaded via reflection. This means Warteschlangensimulator itself is still compatible to Java 11. If using Java 11 the generatores marked as "requires Java 17 or later" are not available.
 
-More information on pseudo random number generators: [List of random number generators](https://en.wikipedia.org/wiki/List_of_random_number_generators).
+More information on pseudorandom number generators: [List of random number generators](https://en.wikipedia.org/wiki/List_of_random_number_generators).

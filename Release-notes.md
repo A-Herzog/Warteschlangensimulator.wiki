@@ -5,6 +5,7 @@
 * When recording the autocorrelation, you can now set the step size.
 * [Fix] Overwrite warning dialog is shown twice.
 * [Fix] The Linux startup scripts did not work if the path contained a space.
+* [Fix] When simulating with multiple CPU cores, the autocorrelation recording could be inaccurate for discrete distributions.
 
 ## Version 6.0.0 (2026-04-20)
 

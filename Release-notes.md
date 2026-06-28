@@ -1,5 +1,6 @@
 ## Plans for version 6.1.0 (autumn/winter 2026)
 
+* An optional condition can now be specified at signal stations that must be met for a signal to be triggered.
 * If the simulator is running on Java 17 or later, 8 additional pseudo-random number generators from the JDK are available.
 * Added Drand48Mix, XoRoShiRo1024++, XoRoShiRo1024*, XoRoShiRo1024**, PcgRxsMXs64, Philox4x64 and SFC64 as additional optional pseudorandom number generators.
 * When recording the autocorrelation, you can now set the step size.

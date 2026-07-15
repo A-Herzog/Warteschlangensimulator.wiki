@@ -5,6 +5,7 @@
 * If the simulator is running on Java 17 or later, 8 additional pseudo-random number generators from the JDK are available.
 * Added Drand48Mix, XoRoShiRo1024++, XoRoShiRo1024*, XoRoShiRo1024**, PcgRxsMXs64, Philox4x64 and SFC64 as additional optional pseudorandom number generators.
 * When recording the autocorrelation, you can now set the step size.
+* Using Kahan summation in statistic recording for higher precision.
 * [Fix] Overwrite warning dialog is shown twice.
 * [Fix] The Linux startup scripts did not work if the path contained a space.
 * [Fix] When simulating with multiple CPU cores, the autocorrelation recording could be inaccurate for discrete distributions.

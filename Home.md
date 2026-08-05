@@ -34,6 +34,7 @@ An **overview of the features** including some **screenshots** can be found on t
 * [[Pseudorandom number generators|Pseudorandom-number-generators]]
 * [[Linux UI scaling|Linux-UI-scaling]]
 * [[Silent installation|Silent installation]]
+* [[Download integrity checker|Download integrity checker]]
 
 ## For developers
 

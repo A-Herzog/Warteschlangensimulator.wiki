@@ -1,5 +1,6 @@
 ## Plans for version 6.1.0 (autumn/winter 2026)
 
+* New station type: Multi signal
 * An optional condition can now be specified at signal stations that must be met for a signal to be triggered.
 * The edit dialog for source stations now allows to display the arrivals per interval as diagram.
 * If the simulator is running on Java 17 or later, 8 additional pseudo-random number generators from the JDK are available.

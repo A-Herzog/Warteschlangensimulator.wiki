@@ -1,5 +1,6 @@
 On this page publications about Warteschlangensimulator or refering to Warteschlangensimulator are list:
 
+* N. Loges, A. Herzog: [The Digital Twin of Quality Control Labs of the Business Unit Nutrition & Health at BASF Ludwigshafen](https://link.springer.com/chapter/10.1007/978-3-032-29720-4_3). In: [ Simulation Science: Third International Workshop, SimScience 2025, Clausthal-Zellerfeld, Germany, May 7–9, 2025, Revised Selected Papers](https://link.springer.com/book/10.1007/978-3-032-29720-4). Springer 2026.
 * A. Herzog: [Stochastische Produktionsplanung - Praxisorientierte Modellierung und Analyse von Fertigungsprozessen mit Unsicherheiten](https://link.springer.com/book/10.1007/978-3-658-50429-8). Springer 2026.
 * A. Herzog: [A Discrete Process Modelling Study of ARGESIM Benchmark ’C2 – Flexible Assembly System’ with Warteschlangensimulator](https://www.sne-journal.org/fileadmin/user_upload_sne/SNE_Issues_OA/SNE_34_1/articles/sne.34.1.10673.bn02.OA.pdf). In: Simulation Notes Europe 34(1), 2024, 23-28.
 * A. Herzog: [A Discrete Process Modelling Study of ARGESIM Comparison ’C22 – Non-standard Queuing Policies’ with Warteschlangensimulator](https://www.sne-journal.org/fileadmin/user_upload_sne/SNE_Issues_OA/SNE_34_1/articles/sne.34.1.10674.bn22.OA.pdf). In: Simulation Notes Europe 34(1), 2024, 29-34.

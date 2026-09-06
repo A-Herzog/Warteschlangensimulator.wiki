@@ -7,6 +7,7 @@
 * Added Drand48Mix, XoRoShiRo1024++, XoRoShiRo1024*, XoRoShiRo1024**, PcgRxsMXs64, Philox4x64 and SFC64 as additional optional pseudorandom number generators.
 * When recording the autocorrelation, you can now set the step size.
 * Using Kahan summation in statistic recording for higher precision.
+* Statistical tables can now also be saved in Markdown format.
 * The gamma distribution is now also available in the model generator for service times.
 * [Fix] Overwrite warning dialog is shown twice.
 * [Fix] The Linux startup scripts did not work if the path contained a space.

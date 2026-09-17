@@ -9,6 +9,7 @@
 * Using Kahan summation in statistic recording for higher precision.
 * Statistical tables can now also be saved in Markdown format.
 * The gamma distribution is now also available in the model generator for service times.
+* [Fix] If the simulator was installed using the installer in a directory whose name contains a space, the program might not have been able to start.
 * [Fix] Overwrite warning dialog is shown twice.
 * [Fix] The Linux startup scripts did not work if the path contained a space.
 * [Fix] When simulating with multiple CPU cores, the autocorrelation recording could be inaccurate for discrete distributions.

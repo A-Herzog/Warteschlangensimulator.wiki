@@ -1,4 +1,4 @@
-## Plans for version 6.1.0 (2026-10-12)
+## Version 6.1.0 (2026-10-12)
 
 * New station type: Multi signal
 * An optional condition can now be specified at signal stations that must be met for a signal to be triggered.

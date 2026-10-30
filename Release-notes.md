@@ -1,3 +1,7 @@
+## Plans for version 6.2.0 (summer 2027)
+
+* New optional collision mode at delay stations
+
 ## Version 6.1.0 (2026-10-12)
 
 * New station type: Multi signal

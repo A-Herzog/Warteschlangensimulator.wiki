@@ -1,6 +1,7 @@
 ## Plans for version 6.2.0 (summer 2027)
 
 * New optional collision mode at delay stations
+* In the statistics, the counter data is now also displayed in tables.
 
 ## Version 6.1.0 (2026-10-12)
 

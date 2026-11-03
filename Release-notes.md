@@ -1,6 +1,7 @@
 ## Plans for version 6.2.0 (summer 2027)
 
 * New optional collision mode at delay stations
+* At batch and match stations, is now possible to configure how the time intervals that occur there should be recorded in the statistics.
 * In the statistics, the counter data is now also displayed in tables.
 
 ## Version 6.1.0 (2026-10-12)

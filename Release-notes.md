@@ -4,6 +4,7 @@
 * New optional collision mode at delay stations
 * At batch and match stations, is now possible to configure how the time intervals that occur there should be recorded in the statistics.
 * In the statistics, the counter data is now also displayed in tables.
+* For each source, one can now specify whether the clients generated there should be included in the statistics.
 * Optimization of the simulation performance at duplicate stations.
 
 ## Version 6.1.0 (2026-10-12)
